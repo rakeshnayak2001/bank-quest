@@ -1,0 +1,2859 @@
+{
+"exam": {
+"name": "RRB PO prelims",
+"date": "2027-11-20",
+"note": "Expected date: the 2026 prelims were on 21–22 Nov. Confirm on ibps.in"
+},
+"exams": [
+{
+"name": "SBI PO / SBI Clerk",
+"when": "Notifications expected mid-2027 (SBI Clerk around Jul–Aug)",
+"role": "Backup",
+"date": "2027-07-15"
+},
+{
+"name": "IBPS PO prelims",
+"when": "~Aug 2027 (2026: 22–23 Aug)",
+"role": "Backup",
+"date": "2027-08-21"
+},
+{
+"name": "RRB PO application",
+"when": "~Sep 2027 (2026: 1–21 Sep). Choose Odisha Grameen Bank",
+"role": "Do not miss",
+"date": "2027-09-01"
+},
+{
+"name": "IBPS Clerk prelims",
+"when": "~Oct 2027 (2026: 10–11 Oct)",
+"role": "Backup",
+"date": "2027-10-09"
+},
+{
+"name": "RRB PO prelims",
+"when": "~20 Nov 2027 (2026: 21–22 Nov)",
+"role": "Main target",
+"date": "2027-11-20"
+},
+{
+"name": "RRB Clerk prelims",
+"when": "~Dec 2027 (2026: 6, 12, 13 Dec)",
+"role": "Backup",
+"date": "2027-12-05"
+},
+{
+"name": "RRB PO mains",
+"when": "~19 Dec 2027 (2026: 20 Dec)",
+"role": "Main target",
+"date": "2027-12-19"
+},
+{
+"name": "RRB PO interview",
+"when": "~Jan–Feb 2028",
+"role": "Main target",
+"date": "2028-01-20"
+}
+],
+"phases": [
+{
+"name": "P1 Prelims core",
+"start": "2026-12-08",
+"end": "2027-03-31",
+"focus": "Calculation speed, arithmetic, inequality, syllogism, seating and puzzles; English and GA 30 min a day",
+"milestone": "Baseline mock Sun 13 Dec · prelims mock every other Sunday · aim 45+/80 by March"
+},
+{
+"name": "P2 Mains build",
+"start": "2027-04-01",
+"end": "2027-07-31",
+"focus": "DI, mains reasoning, computer, full English, banking awareness",
+"milestone": "Prelims mock every Sunday, sectionals on Saturdays, a mains mock monthly from May · aim 55+/80 · buy one test series"
+},
+{
+"name": "P3 Exam season",
+"start": "2027-08-01",
+"end": "2027-11-20",
+"focus": "Three prelims mocks a week, mains mocks, six-month current affairs",
+"milestone": "Apply for RRB PO when IBPS notifies (Sept in 2026) · sit IBPS PO and IBPS Clerk as practice-with-a-prize · RRB PO prelims ~20 Nov"
+},
+{
+"name": "P4 Mains",
+"start": "2027-11-21",
+"end": "2027-12-19",
+"focus": "GA (40 marks) and computer daily, high-level puzzles, DI, a mains mock every Sunday",
+"milestone": "RRB PO mains ~19 Dec · RRB Clerk prelims also falls around here"
+},
+{
+"name": "P5 Interview",
+"start": "2027-12-20",
+"end": "2028-01-31",
+"focus": "Your story, Odisha and rural banking, banking current topics",
+"milestone": "Interview carries 20% of the final score (mains 80%)"
+}
+],
+"topics": [
+{
+"id": "simplification-approximation",
+"section": "Quant – Prelims core",
+"topic": "Simplification & Approximation",
+"phase": "P1 Prelims core",
+"hours": 8,
+"video": {
+"label": "YouTube · Simplification & Approximation",
+"url": "https://www.youtube.com/results?search_query=Simplification+%26+Approximation+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Simplification & Approximation",
+"url": "https://www.google.com/search?q=Simplification+%26+Approximation+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Simplification & Approximation",
+"url": "https://www.google.com/search?q=Simplification+%26+Approximation+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "number-series-missing-wrong",
+"section": "Quant – Prelims core",
+"topic": "Number Series (missing & wrong)",
+"phase": "P1 Prelims core",
+"hours": 8,
+"video": {
+"label": "YouTube · Number Series",
+"url": "https://www.youtube.com/results?search_query=Number+Series+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Number Series",
+"url": "https://www.google.com/search?q=Number+Series+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Number Series",
+"url": "https://www.google.com/search?q=Number+Series+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "quadratic-equations",
+"section": "Quant – Prelims core",
+"topic": "Quadratic Equations",
+"phase": "P1 Prelims core",
+"hours": 4,
+"video": {
+"label": "YouTube · Quadratic Equations",
+"url": "https://www.youtube.com/results?search_query=Quadratic+Equations+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Quadratic Equations",
+"url": "https://www.google.com/search?q=Quadratic+Equations+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Quadratic Equations",
+"url": "https://www.google.com/search?q=Quadratic+Equations+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "percentage",
+"section": "Quant – Arithmetic",
+"topic": "Percentage",
+"phase": "P1 Prelims core",
+"hours": 6,
+"video": {
+"label": "YouTube · Percentage",
+"url": "https://www.youtube.com/results?search_query=Percentage+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Percentage",
+"url": "https://www.google.com/search?q=Percentage+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Percentage",
+"url": "https://www.google.com/search?q=Percentage+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "ratio-proportion",
+"section": "Quant – Arithmetic",
+"topic": "Ratio & Proportion",
+"phase": "P1 Prelims core",
+"hours": 4,
+"video": {
+"label": "YouTube · Ratio & Proportion",
+"url": "https://www.youtube.com/results?search_query=Ratio+%26+Proportion+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Ratio & Proportion",
+"url": "https://www.google.com/search?q=Ratio+%26+Proportion+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Ratio & Proportion",
+"url": "https://www.google.com/search?q=Ratio+%26+Proportion+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "averages-ages",
+"section": "Quant – Arithmetic",
+"topic": "Averages & Ages",
+"phase": "P1 Prelims core",
+"hours": 4,
+"video": {
+"label": "YouTube · Averages & Ages",
+"url": "https://www.youtube.com/results?search_query=Averages+%26+Ages+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Averages & Ages",
+"url": "https://www.google.com/search?q=Averages+%26+Ages+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Averages & Ages",
+"url": "https://www.google.com/search?q=Averages+%26+Ages+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "profit-loss-discount",
+"section": "Quant – Arithmetic",
+"topic": "Profit, Loss & Discount",
+"phase": "P1 Prelims core",
+"hours": 6,
+"video": {
+"label": "YouTube · Profit, Loss & Discount",
+"url": "https://www.youtube.com/results?search_query=Profit%2C+Loss+%26+Discount+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Profit, Loss & Discount",
+"url": "https://www.google.com/search?q=Profit%2C+Loss+%26+Discount+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Profit, Loss & Discount",
+"url": "https://www.google.com/search?q=Profit%2C+Loss+%26+Discount+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "simple-compound-interest",
+"section": "Quant – Arithmetic",
+"topic": "Simple & Compound Interest",
+"phase": "P1 Prelims core",
+"hours": 5,
+"video": {
+"label": "YouTube · Simple & Compound Interest",
+"url": "https://www.youtube.com/results?search_query=Simple+%26+Compound+Interest+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Simple & Compound Interest",
+"url": "https://www.google.com/search?q=Simple+%26+Compound+Interest+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Simple & Compound Interest",
+"url": "https://www.google.com/search?q=Simple+%26+Compound+Interest+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "partnership",
+"section": "Quant – Arithmetic",
+"topic": "Partnership",
+"phase": "P1 Prelims core",
+"hours": 3,
+"video": {
+"label": "YouTube · Partnership",
+"url": "https://www.youtube.com/results?search_query=Partnership+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Partnership",
+"url": "https://www.google.com/search?q=Partnership+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Partnership",
+"url": "https://www.google.com/search?q=Partnership+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "mixtures-alligation",
+"section": "Quant – Arithmetic",
+"topic": "Mixtures & Alligation",
+"phase": "P1 Prelims core",
+"hours": 4,
+"video": {
+"label": "YouTube · Mixtures & Alligation",
+"url": "https://www.youtube.com/results?search_query=Mixtures+%26+Alligation+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Mixtures & Alligation",
+"url": "https://www.google.com/search?q=Mixtures+%26+Alligation+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Mixtures & Alligation",
+"url": "https://www.google.com/search?q=Mixtures+%26+Alligation+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "time-work-pipes",
+"section": "Quant – Arithmetic",
+"topic": "Time & Work, Pipes",
+"phase": "P1 Prelims core",
+"hours": 6,
+"video": {
+"label": "YouTube · Time & Work, Pipes",
+"url": "https://www.youtube.com/results?search_query=Time+%26+Work%2C+Pipes+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Time & Work, Pipes",
+"url": "https://www.google.com/search?q=Time+%26+Work%2C+Pipes+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Time & Work, Pipes",
+"url": "https://www.google.com/search?q=Time+%26+Work%2C+Pipes+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "time-speed-distance-boats-trains",
+"section": "Quant – Arithmetic",
+"topic": "Time, Speed & Distance, Boats & Trains",
+"phase": "P1 Prelims core",
+"hours": 8,
+"video": {
+"label": "YouTube · Time, Speed & Distance, Boats & Trains",
+"url": "https://www.youtube.com/results?search_query=Time%2C+Speed+%26+Distance%2C+Boats+%26+Trains+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Time, Speed & Distance, Boats & Trains",
+"url": "https://www.google.com/search?q=Time%2C+Speed+%26+Distance%2C+Boats+%26+Trains+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Time, Speed & Distance, Boats & Trains",
+"url": "https://www.google.com/search?q=Time%2C+Speed+%26+Distance%2C+Boats+%26+Trains+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "mensuration",
+"section": "Quant – Arithmetic",
+"topic": "Mensuration",
+"phase": "P1 Prelims core",
+"hours": 4,
+"video": {
+"label": "YouTube · Mensuration",
+"url": "https://www.youtube.com/results?search_query=Mensuration+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Mensuration",
+"url": "https://www.google.com/search?q=Mensuration+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Mensuration",
+"url": "https://www.google.com/search?q=Mensuration+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "permutation-combination-probability",
+"section": "Quant – Arithmetic",
+"topic": "Permutation, Combination & Probability",
+"phase": "P1 Prelims core",
+"hours": 6,
+"video": {
+"label": "YouTube · Permutation, Combination & Probability",
+"url": "https://www.youtube.com/results?search_query=Permutation%2C+Combination+%26+Probability+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Permutation, Combination & Probability",
+"url": "https://www.google.com/search?q=Permutation%2C+Combination+%26+Probability+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Permutation, Combination & Probability",
+"url": "https://www.google.com/search?q=Permutation%2C+Combination+%26+Probability+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "table-bar-di",
+"section": "Quant – DI & Mains",
+"topic": "Table & Bar DI",
+"phase": "P2 Mains build",
+"hours": 6,
+"video": {
+"label": "YouTube · Table & Bar DI",
+"url": "https://www.youtube.com/results?search_query=Table+%26+Bar+DI+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Table & Bar DI",
+"url": "https://www.google.com/search?q=Table+%26+Bar+DI+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Table & Bar DI",
+"url": "https://www.google.com/search?q=Table+%26+Bar+DI+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "line-pie-di",
+"section": "Quant – DI & Mains",
+"topic": "Line & Pie DI",
+"phase": "P2 Mains build",
+"hours": 6,
+"video": {
+"label": "YouTube · Line & Pie DI",
+"url": "https://www.youtube.com/results?search_query=Line+%26+Pie+DI+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Line & Pie DI",
+"url": "https://www.google.com/search?q=Line+%26+Pie+DI+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Line & Pie DI",
+"url": "https://www.google.com/search?q=Line+%26+Pie+DI+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "caselet-di",
+"section": "Quant – DI & Mains",
+"topic": "Caselet DI",
+"phase": "P2 Mains build",
+"hours": 6,
+"video": {
+"label": "YouTube · Caselet DI",
+"url": "https://www.youtube.com/results?search_query=Caselet+DI+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Caselet DI",
+"url": "https://www.google.com/search?q=Caselet+DI+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Caselet DI",
+"url": "https://www.google.com/search?q=Caselet+DI+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "missing-arithmetic-di",
+"section": "Quant – DI & Mains",
+"topic": "Missing & Arithmetic DI",
+"phase": "P2 Mains build",
+"hours": 6,
+"video": {
+"label": "YouTube · Missing & Arithmetic DI",
+"url": "https://www.youtube.com/results?search_query=Missing+%26+Arithmetic+DI+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Missing & Arithmetic DI",
+"url": "https://www.google.com/search?q=Missing+%26+Arithmetic+DI+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Missing & Arithmetic DI",
+"url": "https://www.google.com/search?q=Missing+%26+Arithmetic+DI+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "quantity-comparison",
+"section": "Quant – DI & Mains",
+"topic": "Quantity Comparison",
+"phase": "P2 Mains build",
+"hours": 4,
+"video": {
+"label": "YouTube · Quantity Comparison",
+"url": "https://www.youtube.com/results?search_query=Quantity+Comparison+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Quantity Comparison",
+"url": "https://www.google.com/search?q=Quantity+Comparison+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Quantity Comparison",
+"url": "https://www.google.com/search?q=Quantity+Comparison+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "data-sufficiency-quant",
+"section": "Quant – DI & Mains",
+"topic": "Data Sufficiency (quant)",
+"phase": "P2 Mains build",
+"hours": 4,
+"video": {
+"label": "YouTube · Data Sufficiency",
+"url": "https://www.youtube.com/results?search_query=Data+Sufficiency+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Data Sufficiency",
+"url": "https://www.google.com/search?q=Data+Sufficiency+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Data Sufficiency",
+"url": "https://www.google.com/search?q=Data+Sufficiency+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "inequalities-direct-coded",
+"section": "Reasoning – Prelims core",
+"topic": "Inequalities (direct & coded)",
+"phase": "P1 Prelims core",
+"hours": 4,
+"video": {
+"label": "YouTube · Inequalities",
+"url": "https://www.youtube.com/results?search_query=Inequalities+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Inequalities",
+"url": "https://www.google.com/search?q=Inequalities+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Inequalities",
+"url": "https://www.google.com/search?q=Inequalities+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "syllogism",
+"section": "Reasoning – Prelims core",
+"topic": "Syllogism",
+"phase": "P1 Prelims core",
+"hours": 5,
+"video": {
+"label": "YouTube · Syllogism",
+"url": "https://www.youtube.com/results?search_query=Syllogism+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Syllogism",
+"url": "https://www.google.com/search?q=Syllogism+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Syllogism",
+"url": "https://www.google.com/search?q=Syllogism+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "coding-decoding",
+"section": "Reasoning – Prelims core",
+"topic": "Coding-Decoding",
+"phase": "P1 Prelims core",
+"hours": 4,
+"video": {
+"label": "YouTube · Coding-Decoding",
+"url": "https://www.youtube.com/results?search_query=Coding-Decoding+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Coding-Decoding",
+"url": "https://www.google.com/search?q=Coding-Decoding+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Coding-Decoding",
+"url": "https://www.google.com/search?q=Coding-Decoding+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "blood-relations",
+"section": "Reasoning – Prelims core",
+"topic": "Blood Relations",
+"phase": "P1 Prelims core",
+"hours": 3,
+"video": {
+"label": "YouTube · Blood Relations",
+"url": "https://www.youtube.com/results?search_query=Blood+Relations+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Blood Relations",
+"url": "https://www.google.com/search?q=Blood+Relations+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Blood Relations",
+"url": "https://www.google.com/search?q=Blood+Relations+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "direction-sense",
+"section": "Reasoning – Prelims core",
+"topic": "Direction Sense",
+"phase": "P1 Prelims core",
+"hours": 3,
+"video": {
+"label": "YouTube · Direction Sense",
+"url": "https://www.youtube.com/results?search_query=Direction+Sense+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Direction Sense",
+"url": "https://www.google.com/search?q=Direction+Sense+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Direction Sense",
+"url": "https://www.google.com/search?q=Direction+Sense+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "order-ranking",
+"section": "Reasoning – Prelims core",
+"topic": "Order & Ranking",
+"phase": "P1 Prelims core",
+"hours": 2,
+"video": {
+"label": "YouTube · Order & Ranking",
+"url": "https://www.youtube.com/results?search_query=Order+%26+Ranking+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Order & Ranking",
+"url": "https://www.google.com/search?q=Order+%26+Ranking+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Order & Ranking",
+"url": "https://www.google.com/search?q=Order+%26+Ranking+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "alphanumeric-series",
+"section": "Reasoning – Prelims core",
+"topic": "Alphanumeric Series",
+"phase": "P1 Prelims core",
+"hours": 3,
+"video": {
+"label": "YouTube · Alphanumeric Series",
+"url": "https://www.youtube.com/results?search_query=Alphanumeric+Series+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Alphanumeric Series",
+"url": "https://www.google.com/search?q=Alphanumeric+Series+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Alphanumeric Series",
+"url": "https://www.google.com/search?q=Alphanumeric+Series+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "linear-seating-arrangement",
+"section": "Reasoning – Puzzles",
+"topic": "Linear Seating Arrangement",
+"phase": "P1 Prelims core",
+"hours": 6,
+"video": {
+"label": "YouTube · Linear Seating Arrangement",
+"url": "https://www.youtube.com/results?search_query=Linear+Seating+Arrangement+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Linear Seating Arrangement",
+"url": "https://www.google.com/search?q=Linear+Seating+Arrangement+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Linear Seating Arrangement",
+"url": "https://www.google.com/search?q=Linear+Seating+Arrangement+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "circular-square-seating",
+"section": "Reasoning – Puzzles",
+"topic": "Circular & Square Seating",
+"phase": "P1 Prelims core",
+"hours": 6,
+"video": {
+"label": "YouTube · Circular & Square Seating",
+"url": "https://www.youtube.com/results?search_query=Circular+%26+Square+Seating+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Circular & Square Seating",
+"url": "https://www.google.com/search?q=Circular+%26+Square+Seating+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Circular & Square Seating",
+"url": "https://www.google.com/search?q=Circular+%26+Square+Seating+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "floor-box-puzzles",
+"section": "Reasoning – Puzzles",
+"topic": "Floor & Box Puzzles",
+"phase": "P1 Prelims core",
+"hours": 6,
+"video": {
+"label": "YouTube · Floor & Box Puzzles",
+"url": "https://www.youtube.com/results?search_query=Floor+%26+Box+Puzzles+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Floor & Box Puzzles",
+"url": "https://www.google.com/search?q=Floor+%26+Box+Puzzles+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Floor & Box Puzzles",
+"url": "https://www.google.com/search?q=Floor+%26+Box+Puzzles+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "scheduling-puzzles-months-days",
+"section": "Reasoning – Puzzles",
+"topic": "Scheduling Puzzles (months, days)",
+"phase": "P1 Prelims core",
+"hours": 5,
+"video": {
+"label": "YouTube · Scheduling Puzzles",
+"url": "https://www.youtube.com/results?search_query=Scheduling+Puzzles+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Scheduling Puzzles",
+"url": "https://www.google.com/search?q=Scheduling+Puzzles+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Scheduling Puzzles",
+"url": "https://www.google.com/search?q=Scheduling+Puzzles+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "comparison-designation-puzzles",
+"section": "Reasoning – Puzzles",
+"topic": "Comparison & Designation Puzzles",
+"phase": "P1 Prelims core",
+"hours": 4,
+"video": {
+"label": "YouTube · Comparison & Designation Puzzles",
+"url": "https://www.youtube.com/results?search_query=Comparison+%26+Designation+Puzzles+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Comparison & Designation Puzzles",
+"url": "https://www.google.com/search?q=Comparison+%26+Designation+Puzzles+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Comparison & Designation Puzzles",
+"url": "https://www.google.com/search?q=Comparison+%26+Designation+Puzzles+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "input-output",
+"section": "Reasoning – Mains",
+"topic": "Input-Output",
+"phase": "P2 Mains build",
+"hours": 4,
+"video": {
+"label": "YouTube · Input-Output",
+"url": "https://www.youtube.com/results?search_query=Input-Output+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Input-Output",
+"url": "https://www.google.com/search?q=Input-Output+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Input-Output",
+"url": "https://www.google.com/search?q=Input-Output+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "data-sufficiency-reasoning",
+"section": "Reasoning – Mains",
+"topic": "Data Sufficiency (reasoning)",
+"phase": "P2 Mains build",
+"hours": 3,
+"video": {
+"label": "YouTube · Data Sufficiency",
+"url": "https://www.youtube.com/results?search_query=Data+Sufficiency+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Data Sufficiency",
+"url": "https://www.google.com/search?q=Data+Sufficiency+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Data Sufficiency",
+"url": "https://www.google.com/search?q=Data+Sufficiency+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "logical-reasoning-assumption-conclusion-action",
+"section": "Reasoning – Mains",
+"topic": "Logical Reasoning (assumption, conclusion, action)",
+"phase": "P2 Mains build",
+"hours": 6,
+"video": {
+"label": "YouTube · Logical Reasoning",
+"url": "https://www.youtube.com/results?search_query=Logical+Reasoning+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Logical Reasoning",
+"url": "https://www.google.com/search?q=Logical+Reasoning+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Logical Reasoning",
+"url": "https://www.google.com/search?q=Logical+Reasoning+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "high-level-puzzles-mains",
+"section": "Reasoning – Mains",
+"topic": "High-level Puzzles (mains)",
+"phase": "P2 Mains build",
+"hours": 8,
+"video": {
+"label": "YouTube · High-level Puzzles",
+"url": "https://www.youtube.com/results?search_query=High-level+Puzzles+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · High-level Puzzles",
+"url": "https://www.google.com/search?q=High-level+Puzzles+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · High-level Puzzles",
+"url": "https://www.google.com/search?q=High-level+Puzzles+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "reading-comprehension-daily",
+"section": "English",
+"topic": "Reading Comprehension (daily)",
+"phase": "P1 Prelims core",
+"hours": 20,
+"video": {
+"label": "YouTube · Reading Comprehension",
+"url": "https://www.youtube.com/results?search_query=Reading+Comprehension+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Reading Comprehension",
+"url": "https://www.google.com/search?q=Reading+Comprehension+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Reading Comprehension",
+"url": "https://www.google.com/search?q=Reading+Comprehension+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "grammar-error-detection",
+"section": "English",
+"topic": "Grammar & Error Detection",
+"phase": "P1 Prelims core",
+"hours": 8,
+"video": {
+"label": "YouTube · Grammar & Error Detection",
+"url": "https://www.youtube.com/results?search_query=Grammar+%26+Error+Detection+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Grammar & Error Detection",
+"url": "https://www.google.com/search?q=Grammar+%26+Error+Detection+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Grammar & Error Detection",
+"url": "https://www.google.com/search?q=Grammar+%26+Error+Detection+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "cloze-test",
+"section": "English",
+"topic": "Cloze Test",
+"phase": "P1 Prelims core",
+"hours": 4,
+"video": {
+"label": "YouTube · Cloze Test",
+"url": "https://www.youtube.com/results?search_query=Cloze+Test+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Cloze Test",
+"url": "https://www.google.com/search?q=Cloze+Test+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Cloze Test",
+"url": "https://www.google.com/search?q=Cloze+Test+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "para-jumbles",
+"section": "English",
+"topic": "Para Jumbles",
+"phase": "P1 Prelims core",
+"hours": 4,
+"video": {
+"label": "YouTube · Para Jumbles",
+"url": "https://www.youtube.com/results?search_query=Para+Jumbles+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Para Jumbles",
+"url": "https://www.google.com/search?q=Para+Jumbles+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Para Jumbles",
+"url": "https://www.google.com/search?q=Para+Jumbles+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "fillers-word-usage",
+"section": "English",
+"topic": "Fillers & Word Usage",
+"phase": "P1 Prelims core",
+"hours": 4,
+"video": {
+"label": "YouTube · Fillers & Word Usage",
+"url": "https://www.youtube.com/results?search_query=Fillers+%26+Word+Usage+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Fillers & Word Usage",
+"url": "https://www.google.com/search?q=Fillers+%26+Word+Usage+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Fillers & Word Usage",
+"url": "https://www.google.com/search?q=Fillers+%26+Word+Usage+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "vocabulary",
+"section": "English",
+"topic": "Vocabulary",
+"phase": "P1 Prelims core",
+"hours": 6,
+"video": {
+"label": "YouTube · Vocabulary",
+"url": "https://www.youtube.com/results?search_query=Vocabulary+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Vocabulary",
+"url": "https://www.google.com/search?q=Vocabulary+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Vocabulary",
+"url": "https://www.google.com/search?q=Vocabulary+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "descriptive-writing-essay-letter",
+"section": "English",
+"topic": "Descriptive Writing (essay & letter)",
+"phase": "P3 Exam season",
+"hours": 4,
+"video": {
+"label": "YouTube · Descriptive Writing",
+"url": "https://www.youtube.com/results?search_query=Descriptive+Writing+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Descriptive Writing",
+"url": "https://www.google.com/search?q=Descriptive+Writing+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Descriptive Writing",
+"url": "https://www.google.com/search?q=Descriptive+Writing+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "current-affairs-last-6-months",
+"section": "GA & Computer",
+"topic": "Current Affairs (last 6 months)",
+"phase": "P1 Prelims core",
+"hours": 25,
+"video": {
+"label": "YouTube · Current Affairs",
+"url": "https://www.youtube.com/results?search_query=Current+Affairs+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Current Affairs",
+"url": "https://www.affairscloud.com/current-affairs/"
+},
+"pyq": {
+"label": "PYQs · Current Affairs",
+"url": "https://www.google.com/search?q=Current+Affairs+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "banking-awareness",
+"section": "GA & Computer",
+"topic": "Banking Awareness",
+"phase": "P1 Prelims core",
+"hours": 10,
+"video": {
+"label": "YouTube · Banking Awareness",
+"url": "https://www.youtube.com/results?search_query=Banking+Awareness+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Banking Awareness",
+"url": "https://www.google.com/search?q=Banking+Awareness+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Banking Awareness",
+"url": "https://www.google.com/search?q=Banking+Awareness+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "economy-budget-schemes",
+"section": "GA & Computer",
+"topic": "Economy, Budget & Schemes",
+"phase": "P2 Mains build",
+"hours": 6,
+"video": {
+"label": "YouTube · Economy, Budget & Schemes",
+"url": "https://www.youtube.com/results?search_query=Economy%2C+Budget+%26+Schemes+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Economy, Budget & Schemes",
+"url": "https://www.google.com/search?q=Economy%2C+Budget+%26+Schemes+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Economy, Budget & Schemes",
+"url": "https://www.google.com/search?q=Economy%2C+Budget+%26+Schemes+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "static-gk-for-banks",
+"section": "GA & Computer",
+"topic": "Static GK for banks",
+"phase": "P1 Prelims core",
+"hours": 5,
+"video": {
+"label": "YouTube · Static GK for banks",
+"url": "https://www.youtube.com/results?search_query=Static+GK+for+banks+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Static GK for banks",
+"url": "https://www.google.com/search?q=Static+GK+for+banks+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Static GK for banks",
+"url": "https://www.google.com/search?q=Static+GK+for+banks+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "rrbs-nabard-rural-credit",
+"section": "GA & Computer",
+"topic": "RRBs, NABARD & Rural Credit",
+"phase": "P2 Mains build",
+"hours": 4,
+"video": {
+"label": "YouTube · RRBs, NABARD & Rural Credit",
+"url": "https://www.youtube.com/results?search_query=RRBs%2C+NABARD+%26+Rural+Credit+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · RRBs, NABARD & Rural Credit",
+"url": "https://www.google.com/search?q=RRBs%2C+NABARD+%26+Rural+Credit+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · RRBs, NABARD & Rural Credit",
+"url": "https://www.google.com/search?q=RRBs%2C+NABARD+%26+Rural+Credit+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "computer-knowledge",
+"section": "GA & Computer",
+"topic": "Computer Knowledge",
+"phase": "P2 Mains build",
+"hours": 8,
+"video": {
+"label": "YouTube · Computer Knowledge",
+"url": "https://www.youtube.com/results?search_query=Computer+Knowledge+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Computer Knowledge",
+"url": "https://www.indiabix.com/computer-science/questions-and-answers/"
+},
+"pyq": {
+"label": "PYQs · Computer Knowledge",
+"url": "https://www.google.com/search?q=Computer+Knowledge+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "rrb-po-prelims-mocks",
+"section": "Mocks & PYQs",
+"topic": "RRB PO Prelims mocks",
+"phase": "P2 Mains build",
+"hours": 10,
+"video": {
+"label": "YouTube · RRB PO Prelims mocks",
+"url": "https://www.youtube.com/results?search_query=RRB+PO+Prelims+mocks+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · RRB PO Prelims mocks",
+"url": "https://www.google.com/search?q=RRB+PO+Prelims+mocks+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · RRB PO Prelims mocks",
+"url": "https://www.google.com/search?q=RRB+PO+Prelims+mocks+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "rrb-po-mains-mocks",
+"section": "Mocks & PYQs",
+"topic": "RRB PO Mains mocks",
+"phase": "P3 Exam season",
+"hours": 10,
+"video": {
+"label": "YouTube · RRB PO Mains mocks",
+"url": "https://www.youtube.com/results?search_query=RRB+PO+Mains+mocks+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · RRB PO Mains mocks",
+"url": "https://www.google.com/search?q=RRB+PO+Mains+mocks+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · RRB PO Mains mocks",
+"url": "https://www.google.com/search?q=RRB+PO+Mains+mocks+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "memory-based-pyqs",
+"section": "Mocks & PYQs",
+"topic": "Memory-based PYQs",
+"phase": "P2 Mains build",
+"hours": 8,
+"video": {
+"label": "YouTube · Memory-based PYQs",
+"url": "https://www.youtube.com/results?search_query=Memory-based+PYQs+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Memory-based PYQs",
+"url": "https://www.google.com/search?q=Memory-based+PYQs+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Memory-based PYQs",
+"url": "https://www.google.com/search?q=Memory-based+PYQs+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "mock-analysis-routine",
+"section": "Mocks & PYQs",
+"topic": "Mock analysis routine",
+"phase": "P1 Prelims core",
+"hours": 6,
+"video": {
+"label": "YouTube · Mock analysis routine",
+"url": "https://www.youtube.com/results?search_query=Mock+analysis+routine+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Mock analysis routine",
+"url": "https://www.google.com/search?q=Mock+analysis+routine+questions+for+RRB+PO+smartkeeda"
+},
+"pyq": {
+"label": "PYQs · Mock analysis routine",
+"url": "https://www.google.com/search?q=Mock+analysis+routine+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "introduce-yourself-it-to-banking-story",
+"section": "Interview",
+"topic": "Introduce yourself & IT-to-banking story",
+"phase": "P5 Interview",
+"hours": 3,
+"video": {
+"label": "YouTube · Introduce yourself & IT-to-banking story",
+"url": "https://www.youtube.com/results?search_query=Introduce+yourself+%26+IT-to-banking+story+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Introduce yourself & IT-to-banking story",
+"url": "https://www.google.com/search?q=RRB+PO+interview+questions+Introduce+yourself+%26+IT-to-banking+story"
+},
+"pyq": {
+"label": "PYQs · Introduce yourself & IT-to-banking story",
+"url": "https://www.google.com/search?q=RRB+PO+interview+experience+Odisha+Grameen+Bank"
+}
+},
+{
+"id": "odisha-economy-agriculture-rural-banking",
+"section": "Interview",
+"topic": "Odisha economy, agriculture & rural banking",
+"phase": "P5 Interview",
+"hours": 4,
+"video": {
+"label": "YouTube · Odisha economy, agriculture & rural banking",
+"url": "https://www.youtube.com/results?search_query=Odisha+economy%2C+agriculture+%26+rural+banking+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Odisha economy, agriculture & rural banking",
+"url": "https://www.google.com/search?q=RRB+PO+interview+questions+Odisha+economy%2C+agriculture+%26+rural+banking"
+},
+"pyq": {
+"label": "PYQs · Odisha economy, agriculture & rural banking",
+"url": "https://www.google.com/search?q=RRB+PO+interview+experience+Odisha+Grameen+Bank"
+}
+},
+{
+"id": "banking-topics-for-the-interview",
+"section": "Interview",
+"topic": "Banking topics for the interview",
+"phase": "P5 Interview",
+"hours": 4,
+"video": {
+"label": "YouTube · Banking topics for the interview",
+"url": "https://www.youtube.com/results?search_query=Banking+topics+for+the+interview+RRB+PO+bank+exam"
+},
+"practice": {
+"label": "Practice · Banking topics for the interview",
+"url": "https://www.google.com/search?q=RRB+PO+interview+questions+Banking+topics+for+the+interview"
+},
+"pyq": {
+"label": "PYQs · Banking topics for the interview",
+"url": "https://www.google.com/search?q=RRB+PO+interview+experience+Odisha+Grameen+Bank"
+}
+}
+],
+"schedule": [
+{
+"day": "Mon/Tue/Thu/Fri",
+"hours": 3,
+"what": "Quant 1 h · Reasoning 1 h · English 0.5 h · GA/Computer 0.5 h"
+},
+{
+"day": "Wed",
+"hours": 1.5,
+"what": "Revision + error log + current affairs (a prelims mock from Aug)"
+},
+{
+"day": "Sat / Sun",
+"hours": 11,
+"what": "6 h Sat, 5 h Sun; mocks and sectionals land here"
+}
+],
+"days": {
+"2026-12-08": {
+"plan": "QA: Simplification & Approximation (1/10) (1 h, incl. 10-min calculation drill) | Reasoning: Inequalities (direct & coded) (1/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2026-12-09": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2026-12-10": {
+"plan": "QA: Simplification & Approximation (2/10) (1 h, incl. 10-min calculation drill) | Reasoning: Inequalities (direct & coded) (2/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2026-12-11": {
+"plan": "QA: Simplification & Approximation (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: Inequalities (direct & coded) (3/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2026-12-12": {
+"plan": "QA: Simplification & Approximation (5/10) (2 h) | Reasoning: Inequalities (direct & coded) (5/10) (2 h) | English: 2 RCs + Fillers & Word Usage (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2026-12-13": {
+"plan": "★ BASELINE RRB PO PRELIMS MOCK (45 min) — any free mock from the Kit tab. Score does not matter, it shows the gap | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | Reasoning: Inequalities (direct & coded) — basics video (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 5
+},
+"2026-12-14": {
+"plan": "QA: Simplification & Approximation (6/10) (1 h, incl. 10-min calculation drill) | Reasoning: Inequalities (direct & coded) (6/10) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2026-12-15": {
+"plan": "QA: Simplification & Approximation (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Inequalities (direct & coded) (7/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2026-12-16": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2026-12-17": {
+"plan": "QA: Simplification & Approximation (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Inequalities (direct & coded) (8/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2026-12-18": {
+"plan": "QA: Simplification & Approximation (9/10) (1 h, incl. 10-min calculation drill) | Reasoning: Inequalities (direct & coded) (9/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2026-12-19": {
+"plan": "QA: Simplification & Approximation + Number Series (missing & wrong) (1/10) (2 h) | Reasoning: Inequalities + Syllogism (1/10) (2 h) | English: 2 RCs + Fillers & Word Usage (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2026-12-20": {
+"plan": "QA: Number Series (missing & wrong) (3/10) (2 h) | Reasoning: Syllogism (3/10) (2 h) | GA: Economy, Budget & Schemes (1 h)",
+"target": 5
+},
+"2026-12-21": {
+"plan": "QA: Number Series (missing & wrong) (4/10) (1 h, incl. 10-min calculation drill) | Reasoning: Syllogism (4/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2026-12-22": {
+"plan": "QA: Number Series (missing & wrong) (5/10) (1 h, incl. 10-min calculation drill) | Reasoning: Syllogism (5/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"target": 3
+},
+"2026-12-23": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2026-12-24": {
+"plan": "QA: Number Series (missing & wrong) (6/10) (1 h, incl. 10-min calculation drill) | Reasoning: Syllogism (6/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2026-12-25": {
+"plan": "QA: Number Series (missing & wrong) (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Syllogism (7/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2026-12-26": {
+"plan": "QA: Number Series (missing & wrong) (9/10) (2 h) | Reasoning: Syllogism (9/10) (2 h) | English: 2 RCs + Vocabulary (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2026-12-27": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2026-12-28": {
+"plan": "QA: Number Series (missing & wrong) (10/10) (1 h, incl. 10-min calculation drill) | Reasoning: Syllogism (10/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2026-12-29": {
+"plan": "QA: Quadratic Equations (1/7) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (1/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"target": 3
+},
+"2026-12-30": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2026-12-31": {
+"plan": "QA: Quadratic Equations (2/7) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (2/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-01-01": {
+"plan": "QA: Quadratic Equations (3/7) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (3/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-01-02": {
+"plan": "QA: Quadratic Equations (5/7) (2 h) | Reasoning: Coding-Decoding (5/10) (2 h) | English: 2 RCs + Vocabulary (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-01-03": {
+"plan": "QA: Quadratic Equations (7/7) (2 h) | Reasoning: Coding-Decoding (7/10) (2 h) | GA: Banking Awareness (1 h)",
+"target": 5
+},
+"2027-01-04": {
+"plan": "QA: Percentage (1/10) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (8/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-01-05": {
+"plan": "QA: Percentage (2/10) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (9/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2027-01-06": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-01-07": {
+"plan": "QA: Percentage (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (10/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-01-08": {
+"plan": "QA: Percentage (4/10) (1 h, incl. 10-min calculation drill) | Reasoning: Blood Relations (1/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-01-09": {
+"plan": "QA: Percentage (6/10) (2 h) | Reasoning: Blood Relations (3/9) (2 h) | English: 2 RCs + Grammar & Error Detection (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-01-10": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-01-11": {
+"plan": "QA: Percentage (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Blood Relations (4/9) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-01-12": {
+"plan": "QA: Percentage (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Blood Relations (5/9) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-01-13": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-01-14": {
+"plan": "QA: Percentage (9/10) (1 h, incl. 10-min calculation drill) | Reasoning: Blood Relations (6/9) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-01-15": {
+"plan": "QA: Percentage (10/10) (1 h, incl. 10-min calculation drill) | Reasoning: Blood Relations (7/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-01-16": {
+"plan": "QA: Ratio & Proportion (2/7) (2 h) | Reasoning: Blood Relations (9/9) (2 h) | English: 2 RCs + Grammar & Error Detection (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-01-17": {
+"plan": "QA: Ratio & Proportion (4/7) (2 h) | Reasoning: Direction Sense (2/9) (2 h) | GA: Economy, Budget & Schemes (1 h)",
+"target": 5
+},
+"2027-01-18": {
+"plan": "QA: Ratio & Proportion (5/7) (1 h, incl. 10-min calculation drill) | Reasoning: Direction Sense (3/9) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-01-19": {
+"plan": "QA: Ratio & Proportion (6/7) (1 h, incl. 10-min calculation drill) | Reasoning: Direction Sense (4/9) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"target": 3
+},
+"2027-01-20": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-01-21": {
+"plan": "QA: Ratio & Proportion (7/7) (1 h, incl. 10-min calculation drill) | Reasoning: Direction Sense (5/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-01-22": {
+"plan": "QA: Averages & Ages (1/7) (1 h, incl. 10-min calculation drill) | Reasoning: Direction Sense (6/9) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-01-23": {
+"plan": "QA: Averages & Ages (3/7) (2 h) | Reasoning: Direction Sense (8/9) (2 h) | English: 2 RCs + Cloze Test (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-01-24": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-01-25": {
+"plan": "QA: Averages & Ages (4/7) (1 h, incl. 10-min calculation drill) | Reasoning: Direction Sense (9/9) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-01-26": {
+"plan": "QA: Averages & Ages (5/7) (1 h, incl. 10-min calculation drill) | Reasoning: Order & Ranking (1/6) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"target": 3
+},
+"2027-01-27": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-01-28": {
+"plan": "QA: Averages & Ages (6/7) (1 h, incl. 10-min calculation drill) | Reasoning: Order & Ranking (2/6) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-01-29": {
+"plan": "QA: Averages & Ages (7/7) (1 h, incl. 10-min calculation drill) | Reasoning: Order & Ranking (3/6) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-01-30": {
+"plan": "QA: Profit, Loss & Discount (2/10) (2 h) | Reasoning: Order & Ranking (5/6) (2 h) | English: 2 RCs + Cloze Test (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-01-31": {
+"plan": "QA: Profit, Loss & Discount (4/10) (2 h) | Reasoning: Order & Ranking + Alphanumeric Series (1/9) (2 h) | GA: Banking Awareness (1 h)",
+"target": 5
+},
+"2027-02-01": {
+"plan": "QA: Profit, Loss & Discount (5/10) (1 h, incl. 10-min calculation drill) | Reasoning: Alphanumeric Series (2/9) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-02-02": {
+"plan": "QA: Profit, Loss & Discount (6/10) (1 h, incl. 10-min calculation drill) | Reasoning: Alphanumeric Series (3/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2027-02-03": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-02-04": {
+"plan": "QA: Profit, Loss & Discount (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Alphanumeric Series (4/9) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-02-05": {
+"plan": "QA: Profit, Loss & Discount (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Alphanumeric Series (5/9) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-02-06": {
+"plan": "QA: Profit, Loss & Discount (10/10) (2 h) | Reasoning: Alphanumeric Series (7/9) (2 h) | English: 2 RCs + Para Jumbles (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-02-07": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-02-08": {
+"plan": "QA: Simple & Compound Interest (1/9) (1 h, incl. 10-min calculation drill) | Reasoning: Alphanumeric Series (8/9) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-02-09": {
+"plan": "QA: Simple & Compound Interest (2/9) (1 h, incl. 10-min calculation drill) | Reasoning: Alphanumeric Series (9/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-02-10": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-02-11": {
+"plan": "QA: Simple & Compound Interest (3/9) (1 h, incl. 10-min calculation drill) | Reasoning: Linear Seating Arrangement (1/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-02-12": {
+"plan": "QA: Simple & Compound Interest (4/9) (1 h, incl. 10-min calculation drill) | Reasoning: Linear Seating Arrangement (2/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-02-13": {
+"plan": "QA: Simple & Compound Interest (6/9) (2 h) | Reasoning: Linear Seating Arrangement (4/10) (2 h) | English: 2 RCs + Para Jumbles (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-02-14": {
+"plan": "QA: Simple & Compound Interest (8/9) (2 h) | Reasoning: Linear Seating Arrangement (6/10) (2 h) | GA: Economy, Budget & Schemes (1 h)",
+"target": 5
+},
+"2027-02-15": {
+"plan": "QA: Simple & Compound Interest (9/9) (1 h, incl. 10-min calculation drill) | Reasoning: Linear Seating Arrangement (7/10) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-02-16": {
+"plan": "QA: Partnership (1/6) (1 h, incl. 10-min calculation drill) | Reasoning: Linear Seating Arrangement (8/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"target": 3
+},
+"2027-02-17": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-02-18": {
+"plan": "QA: Partnership (2/6) (1 h, incl. 10-min calculation drill) | Reasoning: Linear Seating Arrangement (9/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-02-19": {
+"plan": "QA: Partnership (3/6) (1 h, incl. 10-min calculation drill) | Reasoning: Linear Seating Arrangement (10/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-02-20": {
+"plan": "QA: Partnership (5/6) (2 h) | Reasoning: Circular & Square Seating (2/10) (2 h) | English: 2 RCs + Fillers & Word Usage (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-02-21": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-02-22": {
+"plan": "QA: Partnership (6/6) (1 h, incl. 10-min calculation drill) | Reasoning: Circular & Square Seating (3/10) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-02-23": {
+"plan": "QA: Mixtures & Alligation (1/7) (1 h, incl. 10-min calculation drill) | Reasoning: Circular & Square Seating (4/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"target": 3
+},
+"2027-02-24": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-02-25": {
+"plan": "QA: Mixtures & Alligation (2/7) (1 h, incl. 10-min calculation drill) | Reasoning: Circular & Square Seating (5/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-02-26": {
+"plan": "QA: Mixtures & Alligation (3/7) (1 h, incl. 10-min calculation drill) | Reasoning: Circular & Square Seating (6/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-02-27": {
+"plan": "QA: Mixtures & Alligation (5/7) (2 h) | Reasoning: Circular & Square Seating (8/10) (2 h) | English: 2 RCs + Fillers & Word Usage (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-02-28": {
+"plan": "QA: Mixtures & Alligation (7/7) (2 h) | Reasoning: Circular & Square Seating (10/10) (2 h) | GA: Banking Awareness (1 h)",
+"target": 5
+},
+"2027-03-01": {
+"plan": "QA: Time & Work, Pipes (1/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (1/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-03-02": {
+"plan": "QA: Time & Work, Pipes (2/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (2/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2027-03-03": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-03-04": {
+"plan": "QA: Time & Work, Pipes (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (3/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-03-05": {
+"plan": "QA: Time & Work, Pipes (4/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (4/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-03-06": {
+"plan": "QA: Time & Work, Pipes (6/10) (2 h) | Reasoning: Floor & Box Puzzles (6/10) (2 h) | English: 2 RCs + Vocabulary (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-03-07": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-03-08": {
+"plan": "QA: Time & Work, Pipes (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (7/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-03-09": {
+"plan": "QA: Time & Work, Pipes (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (8/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-03-10": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-03-11": {
+"plan": "QA: Time & Work, Pipes (9/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (9/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-03-12": {
+"plan": "QA: Time & Work, Pipes (10/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (10/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-03-13": {
+"plan": "QA: Time, Speed & Distance, Boats & Trains (2/10) (2 h) | Reasoning: Scheduling Puzzles (months, days) (2/10) (2 h) | English: 2 RCs + Vocabulary (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-03-14": {
+"plan": "QA: Time, Speed & Distance, Boats & Trains (4/10) (2 h) | Reasoning: Scheduling Puzzles (months, days) (4/10) (2 h) | GA: Economy, Budget & Schemes (1 h)",
+"target": 5
+},
+"2027-03-15": {
+"plan": "QA: Time, Speed & Distance, Boats & Trains (5/10) (1 h, incl. 10-min calculation drill) | Reasoning: Scheduling Puzzles (months, days) (5/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-03-16": {
+"plan": "QA: Time, Speed & Distance, Boats & Trains (6/10) (1 h, incl. 10-min calculation drill) | Reasoning: Scheduling Puzzles (months, days) (6/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"target": 3
+},
+"2027-03-17": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-03-18": {
+"plan": "QA: Time, Speed & Distance, Boats & Trains (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Scheduling Puzzles (months, days) (7/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-03-19": {
+"plan": "QA: Time, Speed & Distance, Boats & Trains (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Scheduling Puzzles (months, days) (8/10) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-03-20": {
+"plan": "QA: Time, Speed & Distance, Boats & Trains (10/10) (2 h) | Reasoning: Scheduling Puzzles (months, days) (10/10) (2 h) | English: 2 RCs + Grammar & Error Detection (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-03-21": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-03-22": {
+"plan": "QA: Mensuration (1/7) (1 h, incl. 10-min calculation drill) | Reasoning: Comparison & Designation Puzzles (1/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-03-23": {
+"plan": "QA: Mensuration (2/7) (1 h, incl. 10-min calculation drill) | Reasoning: Comparison & Designation Puzzles (2/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"target": 3
+},
+"2027-03-24": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-03-25": {
+"plan": "QA: Mensuration (3/7) (1 h, incl. 10-min calculation drill) | Reasoning: Comparison & Designation Puzzles (3/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-03-26": {
+"plan": "QA: Mensuration (4/7) (1 h, incl. 10-min calculation drill) | Reasoning: Comparison & Designation Puzzles (4/10) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-03-27": {
+"plan": "QA: Mensuration (6/7) (2 h) | Reasoning: Comparison & Designation Puzzles (6/10) (2 h) | English: 2 RCs + Grammar & Error Detection (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | Error log: weekly review (0.5 h)",
+"target": 6
+},
+"2027-03-28": {
+"plan": "QA: Mensuration + Permutation, Combination & Probability (1/10) (2 h) | Reasoning: Comparison & Designation Puzzles (8/10) (2 h) | GA: Banking Awareness (1 h)",
+"target": 5
+},
+"2027-03-29": {
+"plan": "QA: Permutation, Combination & Probability (2/10) (1 h, incl. 10-min calculation drill) | Reasoning: Comparison & Designation Puzzles (9/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-03-30": {
+"plan": "QA: Permutation, Combination & Probability (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: Comparison & Designation Puzzles (10/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2027-03-31": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-04-01": {
+"plan": "QA: Permutation, Combination & Probability (4/10) (1 h, incl. 10-min calculation drill) | Reasoning: Input-Output (1/10) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-04-02": {
+"plan": "QA: Permutation, Combination & Probability (5/10) (1 h, incl. 10-min calculation drill) | Reasoning: Input-Output (2/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-04-03": {
+"plan": "★ Reasoning sectional (20 min) + analysis (0.5 h) | QA: Permutation, Combination & Probability (7/10) (2 h) | Reasoning: Input-Output (4/10) (2 h) | English: 2 RCs + Cloze Test (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-04-04": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-04-05": {
+"plan": "QA: Permutation, Combination & Probability (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Input-Output (5/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-04-06": {
+"plan": "QA: Permutation, Combination & Probability (9/10) (1 h, incl. 10-min calculation drill) | Reasoning: Input-Output (6/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-04-07": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-04-08": {
+"plan": "QA: Permutation, Combination & Probability (10/10) (1 h, incl. 10-min calculation drill) | Reasoning: Input-Output (7/10) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-04-09": {
+"plan": "QA: Table & Bar DI (1/10) (1 h, incl. 10-min calculation drill) | Reasoning: Input-Output (8/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-04-10": {
+"plan": "★ Quant sectional (20 min) + analysis (0.5 h) | QA: Table & Bar DI (3/10) (2 h) | Reasoning: Input-Output (10/10) (2 h) | English: 2 RCs + Cloze Test (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-04-11": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-04-12": {
+"plan": "QA: Table & Bar DI (4/10) (1 h, incl. 10-min calculation drill) | Reasoning: Data Sufficiency (reasoning) (1/9) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-04-13": {
+"plan": "QA: Table & Bar DI (5/10) (1 h, incl. 10-min calculation drill) | Reasoning: Data Sufficiency (reasoning) (2/9) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"target": 3
+},
+"2027-04-14": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-04-15": {
+"plan": "QA: Table & Bar DI (6/10) (1 h, incl. 10-min calculation drill) | Reasoning: Data Sufficiency (reasoning) (3/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-04-16": {
+"plan": "QA: Table & Bar DI (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Data Sufficiency (reasoning) (4/9) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-04-17": {
+"plan": "★ Reasoning sectional (20 min) + analysis (0.5 h) | QA: Table & Bar DI (9/10) (2 h) | Reasoning: Data Sufficiency (reasoning) (6/9) (2 h) | English: 2 RCs + Cloze Test (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-04-18": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-04-19": {
+"plan": "QA: Table & Bar DI (10/10) (1 h, incl. 10-min calculation drill) | Reasoning: Data Sufficiency (reasoning) (7/9) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-04-20": {
+"plan": "QA: Line & Pie DI (1/10) (1 h, incl. 10-min calculation drill) | Reasoning: Data Sufficiency (reasoning) (8/9) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"target": 3
+},
+"2027-04-21": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-04-22": {
+"plan": "QA: Line & Pie DI (2/10) (1 h, incl. 10-min calculation drill) | Reasoning: Data Sufficiency (reasoning) (9/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-04-23": {
+"plan": "QA: Line & Pie DI (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: Logical Reasoning (assumption, conclusion, action) (1/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-04-24": {
+"plan": "★ Quant sectional (20 min) + analysis (0.5 h) | QA: Line & Pie DI (5/10) (2 h) | Reasoning: Logical Reasoning (assumption, conclusion, action) (3/10) (2 h) | English: 2 RCs + Cloze Test (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-04-25": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-04-26": {
+"plan": "QA: Line & Pie DI (6/10) (1 h, incl. 10-min calculation drill) | Reasoning: Logical Reasoning (assumption, conclusion, action) (4/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-04-27": {
+"plan": "QA: Line & Pie DI (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Logical Reasoning (assumption, conclusion, action) (5/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2027-04-28": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-04-29": {
+"plan": "QA: Line & Pie DI (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Logical Reasoning (assumption, conclusion, action) (6/10) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-04-30": {
+"plan": "QA: Line & Pie DI (9/10) (1 h, incl. 10-min calculation drill) | Reasoning: Logical Reasoning (assumption, conclusion, action) (7/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-05-01": {
+"plan": "★ Reasoning sectional (20 min) + analysis (0.5 h) | QA: Line & Pie DI + Caselet DI (1/10) (2 h) | Reasoning: Logical Reasoning (assumption, conclusion, action) (9/10) (2 h) | English: 2 RCs + Cloze Test (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-05-02": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-05-03": {
+"plan": "QA: Caselet DI (2/10) (1 h, incl. 10-min calculation drill) | Reasoning: Logical Reasoning (assumption, conclusion, action) (10/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-05-04": {
+"plan": "QA: Caselet DI (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) (1/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-05-05": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-05-06": {
+"plan": "QA: Caselet DI (4/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) (2/10) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-05-07": {
+"plan": "QA: Caselet DI (5/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) (3/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-05-08": {
+"plan": "★ Quant sectional (20 min) + analysis (0.5 h) | QA: Caselet DI (7/10) (2 h) | Reasoning: High-level Puzzles (mains) (5/10) (2 h) | English: 2 RCs + Cloze Test (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-05-09": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-05-10": {
+"plan": "QA: Caselet DI (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) (6/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-05-11": {
+"plan": "QA: Caselet DI (9/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) (7/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"target": 3
+},
+"2027-05-12": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-05-13": {
+"plan": "QA: Caselet DI (10/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) (8/10) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-05-14": {
+"plan": "QA: Missing & Arithmetic DI (1/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) (9/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-05-15": {
+"plan": "★ Reasoning sectional (20 min) + analysis (0.5 h) | QA: Missing & Arithmetic DI (3/10) (2 h) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (2 h) | English: 2 RCs + Cloze Test (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-05-16": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-05-17": {
+"plan": "QA: Missing & Arithmetic DI (4/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-05-18": {
+"plan": "QA: Missing & Arithmetic DI (5/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"target": 3
+},
+"2027-05-19": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-05-20": {
+"plan": "QA: Missing & Arithmetic DI (6/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-05-21": {
+"plan": "QA: Missing & Arithmetic DI (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-05-22": {
+"plan": "★ Quant sectional (20 min) + analysis (0.5 h) | QA: Missing & Arithmetic DI (9/10) (2 h) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (2 h) | English: 2 RCs + Cloze Test (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-05-23": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-05-24": {
+"plan": "QA: Missing & Arithmetic DI (10/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-05-25": {
+"plan": "QA: Quantity Comparison (1/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2027-05-26": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-05-27": {
+"plan": "QA: Quantity Comparison (2/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-05-28": {
+"plan": "QA: Quantity Comparison (3/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-05-29": {
+"plan": "★ RRB PO MAINS MOCK (2 h · 200 marks: Reasoning, Quant, English, GA, Computer) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | GA: Current Affairs (last 6 months) — weekly revision (1 h) | Error log: weekly review (0.5 h)",
+"target": 5
+},
+"2027-05-30": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-05-31": {
+"plan": "QA: Quantity Comparison (4/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-06-01": {
+"plan": "QA: Quantity Comparison (5/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-06-02": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-06-03": {
+"plan": "QA: Quantity Comparison (6/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-06-04": {
+"plan": "QA: Quantity Comparison (7/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-06-05": {
+"plan": "★ Reasoning sectional (20 min) + analysis (0.5 h) | QA: Data Sufficiency (quant) (2/7) (2 h) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (2 h) | English: 2 RCs + Grammar & Error Detection (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-06-06": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-06-07": {
+"plan": "QA: Data Sufficiency (quant) (3/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-06-08": {
+"plan": "QA: Data Sufficiency (quant) (4/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"target": 3
+},
+"2027-06-09": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-06-10": {
+"plan": "QA: Data Sufficiency (quant) (5/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-06-11": {
+"plan": "QA: Data Sufficiency (quant) (6/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-06-12": {
+"plan": "★ Quant sectional (20 min) + analysis (0.5 h) | QA: Data Sufficiency + Mixed Quant set — DI + arithmetic, timed (mains level) (2 h) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (2 h) | English: 2 RCs + Grammar & Error Detection (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-06-13": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-06-14": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-06-15": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"target": 3
+},
+"2027-06-16": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-06-17": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-06-18": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-06-19": {
+"plan": "★ Reasoning sectional (20 min) + analysis (0.5 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (2 h) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (2 h) | English: 2 RCs + Grammar & Error Detection (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-06-20": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-06-21": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-06-22": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2027-06-23": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-06-24": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-06-25": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-06-26": {
+"plan": "★ RRB PO MAINS MOCK (2 h · 200 marks: Reasoning, Quant, English, GA, Computer) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | GA: Current Affairs (last 6 months) — weekly revision (1 h) | Error log: weekly review (0.5 h)",
+"target": 5
+},
+"2027-06-27": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-06-28": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-06-29": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-06-30": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-07-01": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-07-02": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-07-03": {
+"plan": "★ Quant sectional (20 min) + analysis (0.5 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (2 h) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (2 h) | English: 2 RCs + Vocabulary (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-07-04": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-07-05": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-07-06": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"target": 3
+},
+"2027-07-07": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-07-08": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-07-09": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-07-10": {
+"plan": "★ Reasoning sectional (20 min) + analysis (0.5 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (2 h) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (2 h) | English: 2 RCs + Vocabulary (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-07-11": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-07-12": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-07-13": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"target": 3
+},
+"2027-07-14": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-07-15": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-07-16": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-07-17": {
+"plan": "★ Quant sectional (20 min) + analysis (0.5 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (2 h) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (2 h) | English: 2 RCs + Vocabulary (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-07-18": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-07-19": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-07-20": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2027-07-21": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-07-22": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-07-23": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-07-24": {
+"plan": "★ Reasoning sectional (20 min) + analysis (0.5 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (2 h) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (2 h) | English: 2 RCs + Vocabulary (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 6
+},
+"2027-07-25": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-07-26": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-07-27": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-07-28": {
+"plan": "Short day (light Wednesday): Revise: topics due in the Revision card (0.75 h) | Error log: redo 8 wrong questions (0.25 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 1.5
+},
+"2027-07-29": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Computer Knowledge (0.5 h)",
+"target": 3
+},
+"2027-07-30": {
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-07-31": {
+"plan": "★ RRB PO MAINS MOCK (2 h · 200 marks: Reasoning, Quant, English, GA, Computer) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | GA: Current Affairs (last 6 months) — weekly revision (1 h) | Error log: weekly review (0.5 h)",
+"target": 5
+},
+"2027-08-01": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-08-02": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-08-03": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"target": 3
+},
+"2027-08-04": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-08-05": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-08-06": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-08-07": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | English: 2 RCs + Cloze Test (1 h)",
+"target": 6
+},
+"2027-08-08": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-08-09": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-08-10": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"target": 3
+},
+"2027-08-11": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-08-12": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-08-13": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-08-14": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | English: 2 RCs + Cloze Test (1 h)",
+"target": 6
+},
+"2027-08-15": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-08-16": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-08-17": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2027-08-18": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-08-19": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-08-20": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-08-21": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | English: 2 RCs + Cloze Test (1 h)",
+"target": 6
+},
+"2027-08-22": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-08-23": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-08-24": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-08-25": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-08-26": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-08-27": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-08-28": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | English: 2 RCs + Cloze Test (1 h)",
+"target": 6
+},
+"2027-08-29": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-08-30": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-08-31": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"target": 3
+},
+"2027-09-01": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-09-02": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-09-03": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-09-04": {
+"plan": "★ RRB PO MAINS MOCK (2 h · 200 marks: Reasoning, Quant, English, GA, Computer) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | GA: Current Affairs (last 6 months) — weekly revision (1 h) | Error log: weekly review (0.5 h)",
+"target": 5
+},
+"2027-09-05": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-09-06": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-09-07": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"target": 3
+},
+"2027-09-08": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-09-09": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-09-10": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-09-11": {
+"plan": "★ RRB PO MAINS MOCK (2 h · 200 marks: Reasoning, Quant, English, GA, Computer) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | GA: Current Affairs (last 6 months) — weekly revision (1 h) | Error log: weekly review (0.5 h)",
+"target": 5
+},
+"2027-09-12": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-09-13": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-09-14": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2027-09-15": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-09-16": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-09-17": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-09-18": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | English: 2 RCs + Cloze Test (1 h)",
+"target": 6
+},
+"2027-09-19": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-09-20": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-09-21": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-09-22": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-09-23": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-09-24": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-09-25": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | English: 2 RCs + Cloze Test (1 h)",
+"target": 6
+},
+"2027-09-26": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-09-27": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-09-28": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"target": 3
+},
+"2027-09-29": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-09-30": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-10-01": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-10-02": {
+"plan": "★ RRB PO MAINS MOCK (2 h · 200 marks: Reasoning, Quant, English, GA, Computer) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | GA: Current Affairs (last 6 months) — weekly revision (1 h) | Error log: weekly review (0.5 h)",
+"target": 5
+},
+"2027-10-03": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-10-04": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-10-05": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"target": 3
+},
+"2027-10-06": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-10-07": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-10-08": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-10-09": {
+"plan": "★ RRB PO MAINS MOCK (2 h · 200 marks: Reasoning, Quant, English, GA, Computer) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | GA: Current Affairs (last 6 months) — weekly revision (1 h) | Error log: weekly review (0.5 h)",
+"target": 5
+},
+"2027-10-10": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-10-11": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-10-12": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2027-10-13": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-10-14": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-10-15": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-10-16": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | English: 2 RCs + Cloze Test (1 h)",
+"target": 6
+},
+"2027-10-17": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-10-18": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-10-19": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-10-20": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-10-21": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-10-22": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-10-23": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | English: 2 RCs + Cloze Test (1 h)",
+"target": 6
+},
+"2027-10-24": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-10-25": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-10-26": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"target": 3
+},
+"2027-10-27": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-10-28": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-10-29": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-10-30": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h) | English: 2 RCs + Cloze Test (1 h)",
+"target": 6
+},
+"2027-10-31": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-11-01": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-11-02": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"target": 3
+},
+"2027-11-03": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-11-04": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-11-05": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-11-06": {
+"plan": "★ RRB PO MAINS MOCK (2 h · 200 marks: Reasoning, Quant, English, GA, Computer) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | GA: Current Affairs (last 6 months) — weekly revision (1 h) | Error log: weekly review (0.5 h)",
+"target": 5
+},
+"2027-11-07": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-11-08": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-11-09": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Banking Awareness (0.5 h)",
+"target": 3
+},
+"2027-11-10": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (0.5 h): note the 3 biggest mistakes | GA: Current Affairs (last 6 months) — this week (0.25 h)",
+"target": 1.5
+},
+"2027-11-11": {
+"plan": "QA: Arithmetic word problems — 20 Qs timed (1 h) | Reasoning: High-level Puzzles (mains) — 2 sets (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-11-12": {
+"plan": "QA: Mixed prelims section, 40 Qs in 25 min (1 h) | Reasoning: Mixed prelims section, 40 Qs in 25 min (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Computer Knowledge — 25 questions (0.5 h)",
+"target": 3
+},
+"2027-11-13": {
+"plan": "★ RRB PO MAINS MOCK (2 h · 200 marks: Reasoning, Quant, English, GA, Computer) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | GA: Current Affairs (last 6 months) — weekly revision (1 h) | Error log: weekly review (0.5 h)",
+"target": 5
+},
+"2027-11-14": {
+"plan": "★ RRB PO PRELIMS MOCK (45 min · 80 Qs: 40 Reasoning + 40 Quant) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | QA: Weak topic from this mock — 20 questions (1.25 h) | Reasoning: Weak topic from this mock — 2 sets (1 h) | GA: Current Affairs (last 6 months) — weekly revision (0.5 h)",
+"target": 5
+},
+"2027-11-15": {
+"plan": "QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h) | Reasoning: Puzzles — 3 prelims-level sets, 20 min each (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Current Affairs (last 6 months) — this week (0.5 h)",
+"target": 3
+},
+"2027-11-16": {
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Static GK for banks (0.5 h)",
+"target": 3
+},
+"2027-11-17": {
+"plan": "Short day (taper): QA: Simplification & Approximation — 1 drill, no new topics (1 h) | Error log: skim the mistakes you redid (0.5 h)",
+"target": 1.5
+},
+"2027-11-18": {
+"plan": "Short day (taper): QA: Simplification & Approximation — 1 drill, no new topics (1 h) | Error log: skim the mistakes you redid (0.5 h)",
+"target": 1.5
+},
+"2027-11-19": {
+"plan": "Short day (rest): Admit card, ID, centre route. Light revision only",
+"target": 0.5
+},
+"2027-11-20": {
+"plan": "★ RRB PO PRELIMS 2027 (expected date — confirm on your admit card). Sleep well, reach early",
+"target": 0
+},
+"2027-11-21": {
+"plan": "Short day (recover): Write down the questions you remember from prelims, then rest (1 h)",
+"target": 1
+},
+"2027-11-22": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-11-23": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-11-24": {
+"plan": "Short day (light Wednesday): GA: Banking Awareness — RBI, rates, schemes (1 h) | Error log: redo 10 mains mistakes (0.5 h)",
+"target": 1.5
+},
+"2027-11-25": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-11-26": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-11-27": {
+"plan": "GA: Current Affairs (last 6 months) — 2 months revised (2 h) | GA: Banking Awareness (1 h) | Reasoning: Logical Reasoning (assumption, conclusion, action) (1 h) | English: Descriptive Writing (essay & letter) — 1 letter (1 h) | QA: Missing & Arithmetic DI — 2 sets (1 h)",
+"target": 6
+},
+"2027-11-28": {
+"plan": "★ RRB PO MAINS MOCK (2 h · 200 marks: Reasoning, Quant, English, GA, Computer) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | GA: Computer Knowledge — 50 questions (1 h)",
+"target": 5
+},
+"2027-11-29": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-11-30": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-12-01": {
+"plan": "Short day (light Wednesday): GA: Banking Awareness — RBI, rates, schemes (1 h) | Error log: redo 10 mains mistakes (0.5 h)",
+"target": 1.5
+},
+"2027-12-02": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-12-03": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-12-04": {
+"plan": "GA: Current Affairs (last 6 months) — 2 months revised (2 h) | GA: Banking Awareness (1 h) | Reasoning: Logical Reasoning (assumption, conclusion, action) (1 h) | English: Descriptive Writing (essay & letter) — 1 letter (1 h) | QA: Missing & Arithmetic DI — 2 sets (1 h)",
+"target": 6
+},
+"2027-12-05": {
+"plan": "★ RRB PO MAINS MOCK (2 h · 200 marks: Reasoning, Quant, English, GA, Computer) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | GA: Computer Knowledge — 50 questions (1 h)",
+"target": 5
+},
+"2027-12-06": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-12-07": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-12-08": {
+"plan": "Short day (light Wednesday): GA: Banking Awareness — RBI, rates, schemes (1 h) | Error log: redo 10 mains mistakes (0.5 h)",
+"target": 1.5
+},
+"2027-12-09": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-12-10": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-12-11": {
+"plan": "GA: Current Affairs (last 6 months) — 2 months revised (2 h) | GA: Banking Awareness (1 h) | Reasoning: Logical Reasoning (assumption, conclusion, action) (1 h) | English: Descriptive Writing (essay & letter) — 1 letter (1 h) | QA: Missing & Arithmetic DI — 2 sets (1 h)",
+"target": 6
+},
+"2027-12-12": {
+"plan": "★ RRB PO MAINS MOCK (2 h · 200 marks: Reasoning, Quant, English, GA, Computer) | Mock analysis routine (1.5 h): log it in Mocks, tag every wrong + skipped question | GA: Computer Knowledge — 50 questions (1 h)",
+"target": 5
+},
+"2027-12-13": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-12-14": {
+"plan": "Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h) | English: 2 RCs + Cloze Test (0.5 h) | GA: Current Affairs (last 6 months) — month-wise capsule (0.5 h)",
+"target": 3
+},
+"2027-12-15": {
+"plan": "Short day (light Wednesday): GA: Banking Awareness — RBI, rates, schemes (1 h) | Error log: redo 10 mains mistakes (0.5 h)",
+"target": 1.5
+},
+"2027-12-16": {
+"plan": "Short day (taper): GA: Current Affairs (last 6 months) — final capsule (1 h) | Error log: skim the mistakes you redid (0.5 h)",
+"target": 1.5
+},
+"2027-12-17": {
+"plan": "Short day (taper): GA: Current Affairs (last 6 months) — final capsule (1 h) | Error log: skim the mistakes you redid (0.5 h)",
+"target": 1.5
+},
+"2027-12-18": {
+"plan": "Short day (rest): Admit card, ID, centre route. Light revision only",
+"target": 0.5
+},
+"2027-12-19": {
+"plan": "★ RRB PO MAINS 2027 (expected date — confirm on your admit card)",
+"target": 0
+},
+"2027-12-20": {
+"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2027-12-21": {
+"plan": "Interview: Introduce yourself & IT-to-banking story (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2027-12-22": {
+"plan": "Interview: Odisha economy, agriculture & rural banking (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2027-12-23": {
+"plan": "Interview: Banking topics for the interview (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2027-12-24": {
+"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2027-12-25": {
+"plan": "Interview: Introduce yourself & IT-to-banking story (1 h) | Interview: Odisha economy, agriculture & rural banking (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 3
+},
+"2027-12-26": {
+"plan": "Interview: Odisha economy, agriculture & rural banking (1 h) | Interview: Banking topics for the interview (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 3
+},
+"2027-12-27": {
+"plan": "Interview: Banking topics for the interview (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2027-12-28": {
+"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2027-12-29": {
+"plan": "Interview: Introduce yourself & IT-to-banking story (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2027-12-30": {
+"plan": "Interview: Odisha economy, agriculture & rural banking (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2027-12-31": {
+"plan": "Interview: Banking topics for the interview (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-01": {
+"plan": "GA: RRBs, NABARD & Rural Credit (1 h) | Interview: Introduce yourself & IT-to-banking story (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 3
+},
+"2028-01-02": {
+"plan": "Interview: Introduce yourself & IT-to-banking story (1 h) | Interview: Odisha economy, agriculture & rural banking (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 3
+},
+"2028-01-03": {
+"plan": "Interview: Odisha economy, agriculture & rural banking (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-04": {
+"plan": "Interview: Banking topics for the interview (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-05": {
+"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-06": {
+"plan": "Interview: Introduce yourself & IT-to-banking story (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-07": {
+"plan": "Interview: Odisha economy, agriculture & rural banking (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-08": {
+"plan": "Interview: Banking topics for the interview (1 h) | GA: RRBs, NABARD & Rural Credit (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 3
+},
+"2028-01-09": {
+"plan": "GA: RRBs, NABARD & Rural Credit (1 h) | Interview: Introduce yourself & IT-to-banking story (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 3
+},
+"2028-01-10": {
+"plan": "Interview: Introduce yourself & IT-to-banking story (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-11": {
+"plan": "Interview: Odisha economy, agriculture & rural banking (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-12": {
+"plan": "Interview: Banking topics for the interview (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-13": {
+"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-14": {
+"plan": "Interview: Introduce yourself & IT-to-banking story (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-15": {
+"plan": "Interview: Odisha economy, agriculture & rural banking (1 h) | Interview: Banking topics for the interview (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 3
+},
+"2028-01-16": {
+"plan": "Interview: Banking topics for the interview (1 h) | GA: RRBs, NABARD & Rural Credit (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 3
+},
+"2028-01-17": {
+"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-18": {
+"plan": "Interview: Introduce yourself & IT-to-banking story (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-19": {
+"plan": "Interview: Odisha economy, agriculture & rural banking (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-20": {
+"plan": "Interview: Banking topics for the interview (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-21": {
+"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-22": {
+"plan": "Interview: Introduce yourself & IT-to-banking story (1 h) | Interview: Odisha economy, agriculture & rural banking (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 3
+},
+"2028-01-23": {
+"plan": "Interview: Odisha economy, agriculture & rural banking (1 h) | Interview: Banking topics for the interview (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 3
+},
+"2028-01-24": {
+"plan": "Interview: Banking topics for the interview (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-25": {
+"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-26": {
+"plan": "Interview: Introduce yourself & IT-to-banking story (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-27": {
+"plan": "Interview: Odisha economy, agriculture & rural banking (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-28": {
+"plan": "Interview: Banking topics for the interview (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+},
+"2028-01-29": {
+"plan": "GA: RRBs, NABARD & Rural Credit (1 h) | Interview: Introduce yourself & IT-to-banking story (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 3
+},
+"2028-01-30": {
+"plan": "Interview: Introduce yourself & IT-to-banking story (1 h) | Interview: Odisha economy, agriculture & rural banking (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"target": 3
+},
+"2028-01-31": {
+"plan": "Interview: Odisha economy, agriculture & rural banking (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"target": 1
+}
+}
+}
