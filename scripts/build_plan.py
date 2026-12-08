@@ -79,6 +79,8 @@ T = [
     ('GA & Computer', 'Static GK for banks', 5, 'P1'),
     ('GA & Computer', 'RRBs, NABARD & Rural Credit', 4, 'P2'),
     ('GA & Computer', 'Computer Knowledge', 8, 'P2'),
+    ('GA & Computer', 'Odisha GK & Current Affairs', 10, 'P1'),
+    ('GA & Computer', 'Odisha Grameen Bank facts', 2, 'P1'),
     ('Mocks & PYQs', 'RRB PO Prelims mocks', 10, 'P2'),
     ('Mocks & PYQs', 'RRB PO Mains mocks', 10, 'P3'),
     ('Mocks & PYQs', 'Memory-based PYQs', 8, 'P2'),
@@ -101,7 +103,13 @@ def links(sec, name):
     pr = 'https://www.google.com/search?q=' + quote_plus(f'{short} questions for RRB PO smartkeeda')
     py = 'https://www.google.com/search?q=' + quote_plus(f'{short} RRB PO previous year memory based questions')
     if sec.startswith('GA'):
-        if 'Current' in name:
+        if 'Odisha Grameen' in name:
+            pr = 'https://odishabank.bank.in/'
+            yt = 'https://www.youtube.com/results?search_query=' + quote_plus('Odisha Grameen Bank RRB PO interview')
+        elif 'Odisha' in name:
+            yt = 'https://www.youtube.com/results?search_query=' + quote_plus('Odisha current affairs monthly for OSSC OPSC bank exams')
+            pr = 'https://www.google.com/search?q=' + quote_plus('Odisha current affairs this month')
+        elif 'Current' in name:
             pr = 'https://www.affairscloud.com/current-affairs/'
         elif 'Computer' in name:
             pr = 'https://www.indiabix.com/computer-science/questions-and-answers/'
@@ -117,7 +125,7 @@ topics = [{'id': slug(n), 'section': s, 'topic': n, 'phase': PHASE_NAMES[p], 'ho
 qa = [t for t in topics if t['section'].startswith('Quant')]
 lr = [t for t in topics if t['section'].startswith('Reasoning')]
 ENG = ['Grammar & Error Detection', 'Cloze Test', 'Para Jumbles', 'Fillers & Word Usage', 'Vocabulary']
-GA_TUE = ['Banking Awareness', 'Static GK for banks', 'Economy, Budget & Schemes', 'RRBs, NABARD & Rural Credit']
+GA_TUE = ['Banking Awareness', 'Odisha GK & Current Affairs', 'Static GK for banks', 'Economy, Budget & Schemes', 'RRBs, NABARD & Rural Credit']
 
 
 def ndays(t, f):
@@ -186,7 +194,7 @@ def build(fq, fl):
                 out, tgt = ['Short day (rest): Admit card, ID, centre route. Light revision only'], 0.5
         elif ph == 'P5':
             rot = ['Interview: Introduce yourself & IT-to-banking story', 'Interview: Odisha economy, agriculture & rural banking',
-                   'Interview: Banking topics for the interview', 'GA: RRBs, NABARD & Rural Credit']
+                   'Interview: Banking topics for the interview', 'GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products']
             if wd >= 5:
                 out, tgt = [f'{rot[(d.toordinal()) % 4]} (1 h)', f'{rot[(d.toordinal() + 1) % 4]} (1 h)', 'GA: Current Affairs (last 6 months) — this week (1 h)'], 3
             else:
@@ -218,14 +226,14 @@ def build(fq, fl):
                 qrot = {0: 'QA: Simplification & Approximation + Number Series, 30 Qs timed (1 h)', 1: 'QA: DI sets — 3 sets timed (1 h)',
                         3: 'QA: Arithmetic word problems — 20 Qs timed (1 h)', 4: 'QA: Mixed prelims section, 40 Qs in 25 min (1 h)'}
                 out = [qrot[wd], rot[wd], f'English: 1 RC + {eng} (0.5 h)',
-                       'GA: Current Affairs (last 6 months) — this week (0.5 h)' if wd in (0, 3) else 'GA: Computer Knowledge — 25 questions (0.5 h)' if wd == 4 else f'GA: {GA_TUE[gi % 4]} (0.5 h)']
+                       'GA: Current Affairs (last 6 months) — this week (0.5 h)' if wd in (0, 3) else 'GA: Computer Knowledge — 25 questions (0.5 h)' if wd == 4 else f'GA: {GA_TUE[gi % len(GA_TUE)]} (0.5 h)']
                 ei += 1
                 if wd == 1: gi += 1
             else:
                 q = qaQ.next()
                 ga = ('GA: Current Affairs (last 6 months) — this week (0.5 h)' if wd in (0, 4) else
-                      f'GA: {GA_TUE[gi % 4]} (0.5 h)' if wd == 1 else
-                      ('GA: Computer Knowledge (0.5 h)' if ph == 'P2' else 'GA: Static GK for banks (0.5 h)'))
+                      f'GA: {GA_TUE[gi % len(GA_TUE)]} (0.5 h)' if wd == 1 else
+                      ('GA: Computer Knowledge (0.5 h)' if ph == 'P2' else ('GA: Odisha GK & Current Affairs — state news, schemes, budget (0.5 h)' if d.isocalendar()[1] % 2 else 'GA: Static GK for banks (0.5 h)')))
                 if wd == 1: gi += 1
                 out = [f'QA: {q} (1 h, incl. 10-min calculation drill)', f'Reasoning: {lrQ.next()} (1 h)', f'English: 1 RC + {eng} (0.5 h)', ga]
                 ei += 1
@@ -256,7 +264,7 @@ def build(fq, fl):
                                        'GA: Current Affairs (last 6 months) — weekly revision (0.5 h)', 'Error log: weekly review (0.5 h)' if not sect else ''] if x]
                     tgt = 6
                 else:
-                    out = [f'QA: {qtxt} (2 h)', f'Reasoning: {ltxt} (2 h)', f'GA: {GA_TUE[gi % 4]} (1 h)']
+                    out = [f'QA: {qtxt} (2 h)', f'Reasoning: {ltxt} (2 h)', f'GA: {GA_TUE[gi % len(GA_TUE)]} (1 h)']
                     tgt = 5
                 ei += 1
         days[d.isoformat()] = {'plan': ' | '.join(out), 'target': tgt}

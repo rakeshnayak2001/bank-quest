@@ -9,9 +9,11 @@ import Syllabus from './screens/Syllabus'
 import Mocks from './screens/Mocks'
 import Stats from './screens/Stats'
 import Kit from './screens/Kit'
+import Quest from './screens/Quest'
 
 const TABS = [
   { id: 'today', label: 'Today' },
+  { id: 'quest', label: 'Quest' },
   { id: 'calendar', label: 'Calendar' },
   { id: 'syllabus', label: 'Syllabus' },
   { id: 'mocks', label: 'Mocks' },
@@ -28,7 +30,8 @@ export default function App() {
   const openDay = (d) => { setDate(d); setTab('today'); window.scrollTo(0, 0) }
 
   const screen = {
-    today: <Today store={store} date={date} setDate={setDate} theme={theme} toggleTheme={toggleTheme} />,
+    today: <Today store={store} date={date} setDate={setDate} theme={theme} toggleTheme={toggleTheme} goQuest={() => { setTab('quest'); window.scrollTo(0, 0) }} />,
+    quest: <Quest store={store} theme={theme} toggleTheme={toggleTheme} />,
     calendar: <Calendar store={store} openDay={openDay} theme={theme} toggleTheme={toggleTheme} />,
     syllabus: <Syllabus store={store} theme={theme} toggleTheme={toggleTheme} />,
     mocks: <Mocks store={store} theme={theme} toggleTheme={toggleTheme} />,

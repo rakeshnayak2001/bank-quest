@@ -1024,6 +1024,44 @@
 }
 },
 {
+"id": "odisha-gk-current-affairs",
+"section": "GA & Computer",
+"topic": "Odisha GK & Current Affairs",
+"phase": "P1 Prelims core",
+"hours": 10,
+"video": {
+"label": "YouTube · Odisha GK & Current Affairs",
+"url": "https://www.youtube.com/results?search_query=Odisha+current+affairs+monthly+for+OSSC+OPSC+bank+exams"
+},
+"practice": {
+"label": "Practice · Odisha GK & Current Affairs",
+"url": "https://www.google.com/search?q=Odisha+current+affairs+this+month"
+},
+"pyq": {
+"label": "PYQs · Odisha GK & Current Affairs",
+"url": "https://www.google.com/search?q=Odisha+GK+%26+Current+Affairs+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
+"id": "odisha-grameen-bank-facts",
+"section": "GA & Computer",
+"topic": "Odisha Grameen Bank facts",
+"phase": "P1 Prelims core",
+"hours": 2,
+"video": {
+"label": "YouTube · Odisha Grameen Bank facts",
+"url": "https://www.youtube.com/results?search_query=Odisha+Grameen+Bank+RRB+PO+interview"
+},
+"practice": {
+"label": "Practice · Odisha Grameen Bank facts",
+"url": "https://odishabank.bank.in/"
+},
+"pyq": {
+"label": "PYQs · Odisha Grameen Bank facts",
+"url": "https://www.google.com/search?q=Odisha+Grameen+Bank+facts+RRB+PO+previous+year+memory+based+questions"
+}
+},
+{
 "id": "rrb-po-prelims-mocks",
 "section": "Mocks & PYQs",
 "topic": "RRB PO Prelims mocks",
@@ -1204,7 +1242,7 @@
 "target": 3
 },
 "2026-12-15": {
-"plan": "QA: Simplification & Approximation (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Inequalities (direct & coded) (7/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Simplification & Approximation (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Inequalities (direct & coded) (7/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Odisha GK & Current Affairs (0.5 h)",
 "target": 3
 },
 "2026-12-16": {
@@ -1212,7 +1250,7 @@
 "target": 1.5
 },
 "2026-12-17": {
-"plan": "QA: Simplification & Approximation (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Inequalities (direct & coded) (8/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Simplification & Approximation (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Inequalities (direct & coded) (8/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Odisha GK & Current Affairs — state news, schemes, budget (0.5 h)",
 "target": 3
 },
 "2026-12-18": {
@@ -1224,7 +1262,7 @@
 "target": 6
 },
 "2026-12-20": {
-"plan": "QA: Number Series (missing & wrong) (3/10) (2 h) | Reasoning: Syllogism (3/10) (2 h) | GA: Economy, Budget & Schemes (1 h)",
+"plan": "QA: Number Series (missing & wrong) (3/10) (2 h) | Reasoning: Syllogism (3/10) (2 h) | GA: Static GK for banks (1 h)",
 "target": 5
 },
 "2026-12-21": {
@@ -1232,7 +1270,7 @@
 "target": 3
 },
 "2026-12-22": {
-"plan": "QA: Number Series (missing & wrong) (5/10) (1 h, incl. 10-min calculation drill) | Reasoning: Syllogism (5/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"plan": "QA: Number Series (missing & wrong) (5/10) (1 h, incl. 10-min calculation drill) | Reasoning: Syllogism (5/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
 "target": 3
 },
 "2026-12-23": {
@@ -1260,7 +1298,7 @@
 "target": 3
 },
 "2026-12-29": {
-"plan": "QA: Quadratic Equations (1/7) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (1/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"plan": "QA: Quadratic Equations (1/7) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (1/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
 "target": 3
 },
 "2026-12-30": {
@@ -1268,7 +1306,7 @@
 "target": 1.5
 },
 "2026-12-31": {
-"plan": "QA: Quadratic Equations (2/7) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (2/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Quadratic Equations (2/7) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (2/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Odisha GK & Current Affairs — state news, schemes, budget (0.5 h)",
 "target": 3
 },
 "2027-01-01": {
@@ -1280,7 +1318,7 @@
 "target": 6
 },
 "2027-01-03": {
-"plan": "QA: Quadratic Equations (7/7) (2 h) | Reasoning: Coding-Decoding (7/10) (2 h) | GA: Banking Awareness (1 h)",
+"plan": "QA: Quadratic Equations (7/7) (2 h) | Reasoning: Coding-Decoding (7/10) (2 h) | GA: RRBs, NABARD & Rural Credit (1 h)",
 "target": 5
 },
 "2027-01-04": {
@@ -1288,7 +1326,7 @@
 "target": 3
 },
 "2027-01-05": {
-"plan": "QA: Percentage (2/10) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (9/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Banking Awareness (0.5 h)",
+"plan": "QA: Percentage (2/10) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (9/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
 "target": 3
 },
 "2027-01-06": {
@@ -1296,7 +1334,7 @@
 "target": 1.5
 },
 "2027-01-07": {
-"plan": "QA: Percentage (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (10/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Percentage (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: Coding-Decoding (10/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Odisha GK & Current Affairs — state news, schemes, budget (0.5 h)",
 "target": 3
 },
 "2027-01-08": {
@@ -1316,7 +1354,7 @@
 "target": 3
 },
 "2027-01-12": {
-"plan": "QA: Percentage (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Blood Relations (5/9) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Percentage (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Blood Relations (5/9) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Banking Awareness (0.5 h)",
 "target": 3
 },
 "2027-01-13": {
@@ -1336,7 +1374,7 @@
 "target": 6
 },
 "2027-01-17": {
-"plan": "QA: Ratio & Proportion (4/7) (2 h) | Reasoning: Direction Sense (2/9) (2 h) | GA: Economy, Budget & Schemes (1 h)",
+"plan": "QA: Ratio & Proportion (4/7) (2 h) | Reasoning: Direction Sense (2/9) (2 h) | GA: Odisha GK & Current Affairs (1 h)",
 "target": 5
 },
 "2027-01-18": {
@@ -1344,7 +1382,7 @@
 "target": 3
 },
 "2027-01-19": {
-"plan": "QA: Ratio & Proportion (6/7) (1 h, incl. 10-min calculation drill) | Reasoning: Direction Sense (4/9) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"plan": "QA: Ratio & Proportion (6/7) (1 h, incl. 10-min calculation drill) | Reasoning: Direction Sense (4/9) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Odisha GK & Current Affairs (0.5 h)",
 "target": 3
 },
 "2027-01-20": {
@@ -1352,7 +1390,7 @@
 "target": 1.5
 },
 "2027-01-21": {
-"plan": "QA: Ratio & Proportion (7/7) (1 h, incl. 10-min calculation drill) | Reasoning: Direction Sense (5/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Ratio & Proportion (7/7) (1 h, incl. 10-min calculation drill) | Reasoning: Direction Sense (5/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Odisha GK & Current Affairs — state news, schemes, budget (0.5 h)",
 "target": 3
 },
 "2027-01-22": {
@@ -1372,7 +1410,7 @@
 "target": 3
 },
 "2027-01-26": {
-"plan": "QA: Averages & Ages (5/7) (1 h, incl. 10-min calculation drill) | Reasoning: Order & Ranking (1/6) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"plan": "QA: Averages & Ages (5/7) (1 h, incl. 10-min calculation drill) | Reasoning: Order & Ranking (1/6) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
 "target": 3
 },
 "2027-01-27": {
@@ -1392,7 +1430,7 @@
 "target": 6
 },
 "2027-01-31": {
-"plan": "QA: Profit, Loss & Discount (4/10) (2 h) | Reasoning: Order & Ranking + Alphanumeric Series (1/9) (2 h) | GA: Banking Awareness (1 h)",
+"plan": "QA: Profit, Loss & Discount (4/10) (2 h) | Reasoning: Order & Ranking + Alphanumeric Series (1/9) (2 h) | GA: Economy, Budget & Schemes (1 h)",
 "target": 5
 },
 "2027-02-01": {
@@ -1400,7 +1438,7 @@
 "target": 3
 },
 "2027-02-02": {
-"plan": "QA: Profit, Loss & Discount (6/10) (1 h, incl. 10-min calculation drill) | Reasoning: Alphanumeric Series (3/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Banking Awareness (0.5 h)",
+"plan": "QA: Profit, Loss & Discount (6/10) (1 h, incl. 10-min calculation drill) | Reasoning: Alphanumeric Series (3/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
 "target": 3
 },
 "2027-02-03": {
@@ -1408,7 +1446,7 @@
 "target": 1.5
 },
 "2027-02-04": {
-"plan": "QA: Profit, Loss & Discount (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Alphanumeric Series (4/9) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Profit, Loss & Discount (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Alphanumeric Series (4/9) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Odisha GK & Current Affairs — state news, schemes, budget (0.5 h)",
 "target": 3
 },
 "2027-02-05": {
@@ -1428,7 +1466,7 @@
 "target": 3
 },
 "2027-02-09": {
-"plan": "QA: Simple & Compound Interest (2/9) (1 h, incl. 10-min calculation drill) | Reasoning: Alphanumeric Series (9/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Simple & Compound Interest (2/9) (1 h, incl. 10-min calculation drill) | Reasoning: Alphanumeric Series (9/9) (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
 "target": 3
 },
 "2027-02-10": {
@@ -1448,7 +1486,7 @@
 "target": 6
 },
 "2027-02-14": {
-"plan": "QA: Simple & Compound Interest (8/9) (2 h) | Reasoning: Linear Seating Arrangement (6/10) (2 h) | GA: Economy, Budget & Schemes (1 h)",
+"plan": "QA: Simple & Compound Interest (8/9) (2 h) | Reasoning: Linear Seating Arrangement (6/10) (2 h) | GA: Banking Awareness (1 h)",
 "target": 5
 },
 "2027-02-15": {
@@ -1456,7 +1494,7 @@
 "target": 3
 },
 "2027-02-16": {
-"plan": "QA: Partnership (1/6) (1 h, incl. 10-min calculation drill) | Reasoning: Linear Seating Arrangement (8/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"plan": "QA: Partnership (1/6) (1 h, incl. 10-min calculation drill) | Reasoning: Linear Seating Arrangement (8/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Banking Awareness (0.5 h)",
 "target": 3
 },
 "2027-02-17": {
@@ -1464,7 +1502,7 @@
 "target": 1.5
 },
 "2027-02-18": {
-"plan": "QA: Partnership (2/6) (1 h, incl. 10-min calculation drill) | Reasoning: Linear Seating Arrangement (9/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Partnership (2/6) (1 h, incl. 10-min calculation drill) | Reasoning: Linear Seating Arrangement (9/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Odisha GK & Current Affairs — state news, schemes, budget (0.5 h)",
 "target": 3
 },
 "2027-02-19": {
@@ -1484,7 +1522,7 @@
 "target": 3
 },
 "2027-02-23": {
-"plan": "QA: Mixtures & Alligation (1/7) (1 h, incl. 10-min calculation drill) | Reasoning: Circular & Square Seating (4/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"plan": "QA: Mixtures & Alligation (1/7) (1 h, incl. 10-min calculation drill) | Reasoning: Circular & Square Seating (4/10) (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Odisha GK & Current Affairs (0.5 h)",
 "target": 3
 },
 "2027-02-24": {
@@ -1504,7 +1542,7 @@
 "target": 6
 },
 "2027-02-28": {
-"plan": "QA: Mixtures & Alligation (7/7) (2 h) | Reasoning: Circular & Square Seating (10/10) (2 h) | GA: Banking Awareness (1 h)",
+"plan": "QA: Mixtures & Alligation (7/7) (2 h) | Reasoning: Circular & Square Seating (10/10) (2 h) | GA: Static GK for banks (1 h)",
 "target": 5
 },
 "2027-03-01": {
@@ -1512,7 +1550,7 @@
 "target": 3
 },
 "2027-03-02": {
-"plan": "QA: Time & Work, Pipes (2/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (2/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Banking Awareness (0.5 h)",
+"plan": "QA: Time & Work, Pipes (2/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (2/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
 "target": 3
 },
 "2027-03-03": {
@@ -1520,7 +1558,7 @@
 "target": 1.5
 },
 "2027-03-04": {
-"plan": "QA: Time & Work, Pipes (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (3/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Time & Work, Pipes (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (3/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Odisha GK & Current Affairs — state news, schemes, budget (0.5 h)",
 "target": 3
 },
 "2027-03-05": {
@@ -1540,7 +1578,7 @@
 "target": 3
 },
 "2027-03-09": {
-"plan": "QA: Time & Work, Pipes (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (8/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Time & Work, Pipes (8/10) (1 h, incl. 10-min calculation drill) | Reasoning: Floor & Box Puzzles (8/10) (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
 "target": 3
 },
 "2027-03-10": {
@@ -1560,7 +1598,7 @@
 "target": 6
 },
 "2027-03-14": {
-"plan": "QA: Time, Speed & Distance, Boats & Trains (4/10) (2 h) | Reasoning: Scheduling Puzzles (months, days) (4/10) (2 h) | GA: Economy, Budget & Schemes (1 h)",
+"plan": "QA: Time, Speed & Distance, Boats & Trains (4/10) (2 h) | Reasoning: Scheduling Puzzles (months, days) (4/10) (2 h) | GA: RRBs, NABARD & Rural Credit (1 h)",
 "target": 5
 },
 "2027-03-15": {
@@ -1568,7 +1606,7 @@
 "target": 3
 },
 "2027-03-16": {
-"plan": "QA: Time, Speed & Distance, Boats & Trains (6/10) (1 h, incl. 10-min calculation drill) | Reasoning: Scheduling Puzzles (months, days) (6/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"plan": "QA: Time, Speed & Distance, Boats & Trains (6/10) (1 h, incl. 10-min calculation drill) | Reasoning: Scheduling Puzzles (months, days) (6/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
 "target": 3
 },
 "2027-03-17": {
@@ -1576,7 +1614,7 @@
 "target": 1.5
 },
 "2027-03-18": {
-"plan": "QA: Time, Speed & Distance, Boats & Trains (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Scheduling Puzzles (months, days) (7/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Time, Speed & Distance, Boats & Trains (7/10) (1 h, incl. 10-min calculation drill) | Reasoning: Scheduling Puzzles (months, days) (7/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Odisha GK & Current Affairs — state news, schemes, budget (0.5 h)",
 "target": 3
 },
 "2027-03-19": {
@@ -1596,7 +1634,7 @@
 "target": 3
 },
 "2027-03-23": {
-"plan": "QA: Mensuration (2/7) (1 h, incl. 10-min calculation drill) | Reasoning: Comparison & Designation Puzzles (2/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"plan": "QA: Mensuration (2/7) (1 h, incl. 10-min calculation drill) | Reasoning: Comparison & Designation Puzzles (2/10) (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Banking Awareness (0.5 h)",
 "target": 3
 },
 "2027-03-24": {
@@ -1616,7 +1654,7 @@
 "target": 6
 },
 "2027-03-28": {
-"plan": "QA: Mensuration + Permutation, Combination & Probability (1/10) (2 h) | Reasoning: Comparison & Designation Puzzles (8/10) (2 h) | GA: Banking Awareness (1 h)",
+"plan": "QA: Mensuration + Permutation, Combination & Probability (1/10) (2 h) | Reasoning: Comparison & Designation Puzzles (8/10) (2 h) | GA: Odisha GK & Current Affairs (1 h)",
 "target": 5
 },
 "2027-03-29": {
@@ -1624,7 +1662,7 @@
 "target": 3
 },
 "2027-03-30": {
-"plan": "QA: Permutation, Combination & Probability (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: Comparison & Designation Puzzles (10/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Banking Awareness (0.5 h)",
+"plan": "QA: Permutation, Combination & Probability (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: Comparison & Designation Puzzles (10/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Odisha GK & Current Affairs (0.5 h)",
 "target": 3
 },
 "2027-03-31": {
@@ -1764,7 +1802,7 @@
 "target": 3
 },
 "2027-05-04": {
-"plan": "QA: Caselet DI (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) (1/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Caselet DI (3/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) (1/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Odisha GK & Current Affairs (0.5 h)",
 "target": 3
 },
 "2027-05-05": {
@@ -1792,7 +1830,7 @@
 "target": 3
 },
 "2027-05-11": {
-"plan": "QA: Caselet DI (9/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) (7/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"plan": "QA: Caselet DI (9/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) (7/10) (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
 "target": 3
 },
 "2027-05-12": {
@@ -1820,7 +1858,7 @@
 "target": 3
 },
 "2027-05-18": {
-"plan": "QA: Missing & Arithmetic DI (5/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"plan": "QA: Missing & Arithmetic DI (5/10) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
 "target": 3
 },
 "2027-05-19": {
@@ -1848,7 +1886,7 @@
 "target": 3
 },
 "2027-05-25": {
-"plan": "QA: Quantity Comparison (1/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Banking Awareness (0.5 h)",
+"plan": "QA: Quantity Comparison (1/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
 "target": 3
 },
 "2027-05-26": {
@@ -1876,7 +1914,7 @@
 "target": 3
 },
 "2027-06-01": {
-"plan": "QA: Quantity Comparison (5/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Quantity Comparison (5/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Banking Awareness (0.5 h)",
 "target": 3
 },
 "2027-06-02": {
@@ -1904,7 +1942,7 @@
 "target": 3
 },
 "2027-06-08": {
-"plan": "QA: Data Sufficiency (quant) (4/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"plan": "QA: Data Sufficiency (quant) (4/7) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Odisha GK & Current Affairs (0.5 h)",
 "target": 3
 },
 "2027-06-09": {
@@ -1932,7 +1970,7 @@
 "target": 3
 },
 "2027-06-15": {
-"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
 "target": 3
 },
 "2027-06-16": {
@@ -1960,7 +1998,7 @@
 "target": 3
 },
 "2027-06-22": {
-"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Banking Awareness (0.5 h)",
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
 "target": 3
 },
 "2027-06-23": {
@@ -1988,7 +2026,7 @@
 "target": 3
 },
 "2027-06-29": {
-"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
 "target": 3
 },
 "2027-06-30": {
@@ -2016,7 +2054,7 @@
 "target": 3
 },
 "2027-07-06": {
-"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Banking Awareness (0.5 h)",
 "target": 3
 },
 "2027-07-07": {
@@ -2044,7 +2082,7 @@
 "target": 3
 },
 "2027-07-13": {
-"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Odisha GK & Current Affairs (0.5 h)",
 "target": 3
 },
 "2027-07-14": {
@@ -2072,7 +2110,7 @@
 "target": 3
 },
 "2027-07-20": {
-"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Banking Awareness (0.5 h)",
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
 "target": 3
 },
 "2027-07-21": {
@@ -2100,7 +2138,7 @@
 "target": 3
 },
 "2027-07-27": {
-"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: Mixed Quant set — DI + arithmetic, timed (mains level) (1 h, incl. 10-min calculation drill) | Reasoning: High-level Puzzles (mains) — 2 sets, timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
 "target": 3
 },
 "2027-07-28": {
@@ -2128,7 +2166,7 @@
 "target": 3
 },
 "2027-08-03": {
-"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
 "target": 3
 },
 "2027-08-04": {
@@ -2156,7 +2194,7 @@
 "target": 3
 },
 "2027-08-10": {
-"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Banking Awareness (0.5 h)",
 "target": 3
 },
 "2027-08-11": {
@@ -2184,7 +2222,7 @@
 "target": 3
 },
 "2027-08-17": {
-"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Banking Awareness (0.5 h)",
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Odisha GK & Current Affairs (0.5 h)",
 "target": 3
 },
 "2027-08-18": {
@@ -2324,7 +2362,7 @@
 "target": 3
 },
 "2027-09-21": {
-"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Odisha GK & Current Affairs (0.5 h)",
 "target": 3
 },
 "2027-09-22": {
@@ -2352,7 +2390,7 @@
 "target": 3
 },
 "2027-09-28": {
-"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
 "target": 3
 },
 "2027-09-29": {
@@ -2380,7 +2418,7 @@
 "target": 3
 },
 "2027-10-05": {
-"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
 "target": 3
 },
 "2027-10-06": {
@@ -2408,7 +2446,7 @@
 "target": 3
 },
 "2027-10-12": {
-"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Banking Awareness (0.5 h)",
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
 "target": 3
 },
 "2027-10-13": {
@@ -2436,7 +2474,7 @@
 "target": 3
 },
 "2027-10-19": {
-"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Vocabulary (0.5 h) | GA: Banking Awareness (0.5 h)",
 "target": 3
 },
 "2027-10-20": {
@@ -2464,7 +2502,7 @@
 "target": 3
 },
 "2027-10-26": {
-"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Fillers & Word Usage (0.5 h) | GA: Odisha GK & Current Affairs (0.5 h)",
 "target": 3
 },
 "2027-10-27": {
@@ -2492,7 +2530,7 @@
 "target": 3
 },
 "2027-11-02": {
-"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Para Jumbles (0.5 h) | GA: Static GK for banks (0.5 h)",
 "target": 3
 },
 "2027-11-03": {
@@ -2520,7 +2558,7 @@
 "target": 3
 },
 "2027-11-09": {
-"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Banking Awareness (0.5 h)",
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Cloze Test (0.5 h) | GA: Economy, Budget & Schemes (0.5 h)",
 "target": 3
 },
 "2027-11-10": {
@@ -2548,7 +2586,7 @@
 "target": 3
 },
 "2027-11-16": {
-"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: Static GK for banks (0.5 h)",
+"plan": "QA: DI sets — 3 sets timed (1 h) | Reasoning: Inequality + Syllogism + Coding mixed, 35 Qs timed (1 h) | English: 1 RC + Grammar & Error Detection (0.5 h) | GA: RRBs, NABARD & Rural Credit (0.5 h)",
 "target": 3
 },
 "2027-11-17": {
@@ -2684,7 +2722,7 @@
 "target": 0
 },
 "2027-12-20": {
-"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"plan": "GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
 "target": 1
 },
 "2027-12-21": {
@@ -2700,7 +2738,7 @@
 "target": 1
 },
 "2027-12-24": {
-"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"plan": "GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
 "target": 1
 },
 "2027-12-25": {
@@ -2716,7 +2754,7 @@
 "target": 1
 },
 "2027-12-28": {
-"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"plan": "GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
 "target": 1
 },
 "2027-12-29": {
@@ -2732,7 +2770,7 @@
 "target": 1
 },
 "2028-01-01": {
-"plan": "GA: RRBs, NABARD & Rural Credit (1 h) | Interview: Introduce yourself & IT-to-banking story (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"plan": "GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (1 h) | Interview: Introduce yourself & IT-to-banking story (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
 "target": 3
 },
 "2028-01-02": {
@@ -2748,7 +2786,7 @@
 "target": 1
 },
 "2028-01-05": {
-"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"plan": "GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
 "target": 1
 },
 "2028-01-06": {
@@ -2760,11 +2798,11 @@
 "target": 1
 },
 "2028-01-08": {
-"plan": "Interview: Banking topics for the interview (1 h) | GA: RRBs, NABARD & Rural Credit (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"plan": "Interview: Banking topics for the interview (1 h) | GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
 "target": 3
 },
 "2028-01-09": {
-"plan": "GA: RRBs, NABARD & Rural Credit (1 h) | Interview: Introduce yourself & IT-to-banking story (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"plan": "GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (1 h) | Interview: Introduce yourself & IT-to-banking story (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
 "target": 3
 },
 "2028-01-10": {
@@ -2780,7 +2818,7 @@
 "target": 1
 },
 "2028-01-13": {
-"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"plan": "GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
 "target": 1
 },
 "2028-01-14": {
@@ -2792,11 +2830,11 @@
 "target": 3
 },
 "2028-01-16": {
-"plan": "Interview: Banking topics for the interview (1 h) | GA: RRBs, NABARD & Rural Credit (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"plan": "Interview: Banking topics for the interview (1 h) | GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
 "target": 3
 },
 "2028-01-17": {
-"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"plan": "GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
 "target": 1
 },
 "2028-01-18": {
@@ -2812,7 +2850,7 @@
 "target": 1
 },
 "2028-01-21": {
-"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"plan": "GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
 "target": 1
 },
 "2028-01-22": {
@@ -2828,7 +2866,7 @@
 "target": 1
 },
 "2028-01-25": {
-"plan": "GA: RRBs, NABARD & Rural Credit (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
+"plan": "GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (0.5 h) | GA: Current Affairs (last 6 months) — today (0.5 h)",
 "target": 1
 },
 "2028-01-26": {
@@ -2844,7 +2882,7 @@
 "target": 1
 },
 "2028-01-29": {
-"plan": "GA: RRBs, NABARD & Rural Credit (1 h) | Interview: Introduce yourself & IT-to-banking story (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
+"plan": "GA: Odisha Grameen Bank facts — sponsor, HQ, branches, products (1 h) | Interview: Introduce yourself & IT-to-banking story (1 h) | GA: Current Affairs (last 6 months) — this week (1 h)",
 "target": 3
 },
 "2028-01-30": {

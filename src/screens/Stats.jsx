@@ -1,6 +1,7 @@
 import { motion } from '../motion'
 import { useRef, useState } from 'react'
 import { Jelly, JellyCard, BounceNum, jellySpring, ThemeToggle } from '../ui'
+import { weeks as weekHours } from '../game'
 import { PLAN, SUBJECTS, EXAM, EXAM_CAL, daysTo, todayISO, totalH, streak, dayStatus, phaseFor, prettyKey, fmt } from '../store'
 
 // RRB PO prelims is 80 marks (40 Reasoning + 40 Quant, 45 min). 2025 cutoffs by state
@@ -26,7 +27,7 @@ export default function Stats({ store, theme, toggleTheme }) {
   const maxSub = Math.max(1, ...Object.values(bySub))
   const secs = {}
   PLAN.topics.forEach((t) => { const s = (secs[t.section] = secs[t.section] || { n: 0, d: 0 }); s.n++; if (['Done', 'Revised'].includes(store.topic(t.id).status)) s.d++ })
-  const pre = Object.values(store.state.mocks).filter((m) => !m.del && m.exam === 'RRB PO prelims' && Number(m.score) > 0)
+  const pre = Object.values(store.state.mocks).filter((m) => !m.del && m.exam === 'RRB PO prelims' && Number(m.score) > 0).sort((a, b) => (a.date < b.date ? -1 : 1))
     .map((m) => (Number(m.max) > 0 ? (Number(m.score) / Number(m.max)) * 80 : Number(m.score)))
   const recent = pre.slice(-5)
   const avg = recent.length ? (recent.reduce((a, b) => a + b, 0) / recent.length).toFixed(1) : '–'
@@ -55,6 +56,45 @@ export default function Stats({ store, theme, toggleTheme }) {
       </div>
 
       <div className="stats-grid">
+      <JellyCard className="block">
+        <h3>Weekly hours vs plan</h3>
+        {(() => {
+          const ws = weekHours(store, 12)
+          const top = Math.max(26, ...ws.map((w) => Math.max(w.h, w.tgt)))
+          return (
+            <div className="wk-chart">
+              {ws.map((w) => (
+                <div key={w.start} className="wk-col" title={`${fmt(w.start)}: ${w.h.toFixed(1)} h of ${w.tgt} h`}>
+                  <span className="wk-val">{w.h > 0 ? Math.round(w.h) : ''}</span>
+                  <div className="wk-track">
+                    <span className="wk-tgt" style={{ bottom: `${(w.tgt / top) * 100}%` }} />
+                    <span className={'wk-bar' + (w.tgt > 0 && w.h >= w.tgt ? ' hit' : '')} style={{ height: `${(w.h / top) * 100}%` }} />
+                  </div>
+                  <span className="wk-lbl">{fmt(w.start, { day: 'numeric', month: 'short' })}</span>
+                </div>
+              ))}
+            </div>
+          )
+        })()}
+        <p className="muted small">Bars are hours studied each week; the line is that week's planned hours (about 24.5 in a full week). Green means you beat the plan.</p>
+      </JellyCard>
+
+      <JellyCard className="block">
+        <h3>Prelims mock trend</h3>
+        {pre.length === 0 ? <p className="muted small">Log RRB PO prelims mocks to see your score line against the 45, 55 and 60 marks.</p> : (() => {
+          const Wd = 320, Hd = 150, pad = 24
+          const xs = (i) => pad + (pre.length === 1 ? (Wd - 2 * pad) / 2 : (i * (Wd - 2 * pad)) / (pre.length - 1))
+          const ys = (v) => Hd - pad - ((Math.max(20, v) - 20) / 60) * (Hd - 2 * pad)
+          return (
+            <svg viewBox={`0 0 ${Wd} ${Hd}`} className="trend-svg" role="img" aria-label="Prelims mock scores out of 80">
+              {[45, 55, 60].map((c) => (<g key={c}><line x1={pad} x2={Wd - pad} y1={ys(c)} y2={ys(c)} className={'cut c' + c} /><text x={Wd - pad + 3} y={ys(c) + 3} className="cut-t">{c}</text></g>))}
+              <polyline points={pre.map((v, i) => `${xs(i)},${ys(v)}`).join(' ')} className="trend-line" />
+              {pre.map((v, i) => <circle key={i} cx={xs(i)} cy={ys(v)} r={3.5} className={'trend-dot' + (v >= 55 ? ' hit' : '')} />)}
+            </svg>
+          )
+        })()}
+      </JellyCard>
+
       <JellyCard className="block">
         <h3>Hours by subject</h3>
         {SUBJECTS.map((s, i) => (

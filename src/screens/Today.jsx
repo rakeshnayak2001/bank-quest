@@ -1,11 +1,12 @@
 import { useState } from 'react'
 import { Jelly, JellyCard, Ring, Stepper, Sheet, LinkChips, ThemeToggle } from '../ui'
 import { Icon, Tile } from '../icons'
+import { stats, level, quests, dayXP } from '../game'
 import { SUBJECTS, PLAN, EXAM, EXAM_CAL, daysTo, topicsFor, parsePlan, planNote, phaseFor, totalH, todayISO, addDays, fmt, streak, dayStatus, FIRST_DAY, LAST_DAY, revisionDue } from '../store'
 
 const subj = (k) => SUBJECTS.find((s) => s.key === k) || { key: 'extra', color: '#d9c06a', label: 'Extra' }
 
-export default function Today({ store, date, setDate, theme, toggleTheme }) {
+export default function Today({ store, date, setDate, theme, toggleTheme, goQuest }) {
   const today = todayISO()
   const day = store.day(date)
   const target = store.target(date)
@@ -43,6 +44,20 @@ export default function Today({ store, date, setDate, theme, toggleTheme }) {
         {st === 'missed' && <span className="chip bad">Missed</span>}
         {!isToday && <button className="chip link press" onClick={() => setDate(today)}>Back to today →</button>}
       </div>
+
+      {(() => {
+        const gx = stats(store), lv = level(gx.xp), qs = quests(store, date), left = qs.filter((q) => !q.done).length
+        return (
+          <button className="quest-strip press" onClick={goQuest}>
+            <span className="qs-lv">Lv {lv.n}</span>
+            <span className="qs-body">
+              <span className="qs-top"><b>{lv.name}</b><span className="muted"> · +{dayXP(store, date)} XP {isToday ? 'today' : 'this day'}</span></span>
+              <span className="xp-bar"><span style={{ width: `${Math.round(lv.pct * 100)}%` }} /></span>
+            </span>
+            <span className="qs-quests">{left === 0 ? 'All quests done ✓' : `${left} quest${left > 1 ? 's' : ''} left →`}</span>
+          </button>
+        )
+      })()}
 
       <div className="today-grid">
         <div className="hero area-hero">

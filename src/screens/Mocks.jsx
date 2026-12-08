@@ -65,6 +65,16 @@ export default function Mocks({ store, theme, toggleTheme }) {
           <div>
             <div className="mock-title">{m.name || m.exam}</div>
             <div className="muted small">{fmt(m.date)} · {m.exam}{m.weak ? ' · weak: ' + m.weak : ''}</div>
+            {m.exam === 'RRB PO prelims' && Number(m.score) > 0 && (() => {
+              const sc = Number(m.max) > 0 ? (Number(m.score) / Number(m.max)) * 80 : Number(m.score)
+              const hp = 55, left = Math.max(0, hp - sc)
+              return (
+                <div className={'boss' + (left === 0 ? ' won' : '')}>
+                  <span className="boss-name">{left === 0 ? 'Boss defeated' : `Cutoff boss · ${left.toFixed(1)} HP left`}</span>
+                  <span className="boss-hp"><span style={{ width: `${Math.round((left / hp) * 100)}%` }} /></span>
+                </div>
+              )
+            })()}
           </div>
           <div className="mock-score">
             {m.score ? <b>{m.score}<small>{m.max ? '/' + m.max : ''}</small></b> : null}

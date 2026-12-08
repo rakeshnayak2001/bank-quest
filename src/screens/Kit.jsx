@@ -62,6 +62,38 @@ export default function Kit({ store, theme, toggleTheme }) {
     <div className="screen">
       <div className="page-head"><h1 className="page-title">Kit</h1><ThemeToggle theme={theme} toggle={toggleTheme} /></div>
       <div className="kit-grid">
+        <JellyCard className="block wide odisha-card">
+          <h3>Your Odisha edge</h3>
+          <div className="od-grid">
+            <div>
+              <b>Odisha Grameen Bank (OGB)</b>
+              <ul className="small">
+                <li>Formed 1 May 2025 by merging Odisha Gramya Bank and Utkal Grameen Bank ("One State, One RRB").</li>
+                <li>Head office Bhubaneswar · sponsor bank Indian Overseas Bank.</li>
+                <li>Capital split 50 : 15 : 35 (Government of India : Government of Odisha : IOB) · about 979 branches.</li>
+              </ul>
+              <a className="pill" href="https://odishabank.bank.in/" target="_blank" rel="noreferrer">odishabank.bank.in ↗</a>
+            </div>
+            <div>
+              <b>Odia is your advantage</b>
+              <ul className="small">
+                <li>Local-language proficiency is an essential qualification for Officer Scale I. For Odisha, that language is Odia.</li>
+                <li>Having studied Odia up to Class VIII or above counts as proof, so keep your school certificates ready.</li>
+                <li>Exam medium is a separate choice in the form. Pick whichever you read fastest.</li>
+              </ul>
+            </div>
+            <div>
+              <b>Odisha GK for mains and interview</b>
+              <ul className="small">
+                <li>State budget, flagship schemes (farmers, women, health), Odisha's economy and agriculture.</li>
+                <li>Rural banking in Odisha: priority-sector lending, SHGs, Kisan Credit Card, SLBC Odisha.</li>
+                <li>In the plan: Odisha GK slots most weeks, and OGB facts in interview month.</li>
+              </ul>
+              <a className="pill" href="https://www.youtube.com/results?search_query=Odisha+current+affairs+monthly+for+OSSC+OPSC+bank+exams" target="_blank" rel="noreferrer">Odisha current affairs ↗</a>
+            </div>
+          </div>
+        </JellyCard>
+
         <JellyCard className="block wide">
           <h3>Free kit vs paid courses</h3>
           <p className="muted small">Bank-exam courses and offline coaching mostly sell five things: classes, question banks, a schedule, current-affairs PDFs and mocks. Here's what replaces each one for free.</p>
